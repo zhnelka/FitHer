@@ -1,0 +1,675 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BookingVC">
+    <device id="retina6_12" orientation="portrait" appearance="light" />
+    <dependencies>
+        <deployment identifier="iOS" />
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+    </dependencies>
+    <scenes>
+        <scene sceneID="BookingScene">
+            <objects>
+                <viewController id="BookingVC" storyboardIdentifier="Booking" customClass="BookingViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view id="BookingRoot" key="view" contentMode="scaleToFill">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <scrollView id="BScroll" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" translatesAutoresizingMaskIntoConstraints="NO">
+                                <rect key="frame" x="0" y="0" width="390" height="700" />
+                                <subviews>
+                                    <view id="BBody" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                        <subviews>
+                                            <stackView id="BookingStack" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="12">
+                                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                <subviews>
+                                                    <stackView id="Location" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" layoutMarginsRelativeArrangement="YES">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <color key="backgroundColor" white="0.97" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="8" />
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <directionalEdgeInsets key="directionalLayoutMargins" top="6" leading="14" bottom="6" trailing="14" />
+                                                        <subviews>
+                                                            <label id="City" text="Almaty" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="20" weight="semibold" />
+                                                                <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </label>
+                                                            <button id="bookingDate" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="120" height="44" />
+                                                                <color key="backgroundColor" white="0.97" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" id="C-13" constant="44" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="14" weight="medium" />
+                                                                <state key="normal" title="Choose date">
+                                                                    <color key="titleColor" white="0.28" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </state>
+                                                                <accessibility key="accessibilityConfiguration" identifier="bookingDate" />
+                                                            </button>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView id="Tools" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="8">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <button id="bookingFilter" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="109" height="44" />
+                                                                <color key="backgroundColor" white="0.96" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-14" constant="109" />
+                                                                    <constraint firstAttribute="height" id="C-15" constant="44" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" weight="medium" />
+                                                                <state key="normal" title="Filter  ⌄">
+                                                                    <color key="titleColor" white="0.03" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <integer key="value" value="8" />
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <accessibility key="accessibilityConfiguration" identifier="bookingFilter" />
+                                                            </button>
+                                                            <button id="bookingSort" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="85" height="44" />
+                                                                <color key="backgroundColor" white="0.96" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-16" constant="85" />
+                                                                    <constraint firstAttribute="height" id="C-17" constant="44" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" weight="medium" />
+                                                                <state key="normal" title="Sort  ⌄">
+                                                                    <color key="titleColor" white="0.03" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <integer key="value" value="8" />
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <accessibility key="accessibilityConfiguration" identifier="bookingSort" />
+                                                            </button>
+                                                            <view id="ToolsSpacer" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                            </view>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <view id="Map" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="8" />
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-18" firstItem="Map" secondItem="Map" secondAttribute="width" multiplier="0.59" />
+                                                            <constraint firstAttribute="leading" id="C-19" firstItem="MapImage" secondItem="Map" secondAttribute="leading" />
+                                                            <constraint firstAttribute="top" id="C-20" firstItem="MapImage" secondItem="Map" secondAttribute="top" />
+                                                            <constraint firstAttribute="trailing" id="C-21" firstItem="MapImage" secondItem="Map" secondAttribute="trailing" />
+                                                            <constraint firstAttribute="bottom" id="C-22" firstItem="MapImage" secondItem="Map" secondAttribute="bottom" />
+                                                            <constraint firstAttribute="centerX" id="C-29" firstItem="firstStudio" secondItem="Map" secondAttribute="centerX" multiplier="1" />
+                                                            <constraint firstAttribute="centerY" id="C-30" firstItem="firstStudio" secondItem="Map" secondAttribute="centerY" multiplier="1" />
+                                                            <constraint firstAttribute="centerX" id="C-32" firstItem="secondStudio" secondItem="Map" secondAttribute="centerX" multiplier="1.57" />
+                                                            <constraint firstAttribute="centerY" id="C-33" firstItem="secondStudio" secondItem="Map" secondAttribute="centerY" multiplier="1.38" />
+                                                            <constraint firstAttribute="centerX" id="C-35" firstItem="thirdStudio" secondItem="Map" secondAttribute="centerX" multiplier="0.52" />
+                                                            <constraint firstAttribute="centerY" id="C-36" firstItem="thirdStudio" secondItem="Map" secondAttribute="centerY" multiplier="0.55" />
+                                                        </constraints>
+                                                        <subviews>
+                                                            <imageView id="MapImage" userInteractionEnabled="NO" clipsSubviews="YES" contentMode="scaleAspectFill" image="studioMap" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="160" />
+                                                                <color key="backgroundColor" white="0.94" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </imageView>
+                                                            <button id="firstStudio" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="82" height="36" />
+                                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-23" constant="82" />
+                                                                    <constraint firstAttribute="height" id="C-24" constant="36" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13" weight="medium" />
+                                                                <state key="normal" title="Samal">
+                                                                    <color key="titleColor" white="0.03" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <integer key="value" value="18" />
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <accessibility key="accessibilityConfiguration" identifier="firstStudio" />
+                                                                <connections>
+                                                                    <action selector="selectPin:" destination="BookingVC" eventType="touchUpInside" id="A-31" />
+                                                                </connections>
+                                                            </button>
+                                                            <button id="secondStudio" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" tag="1">
+                                                                <rect key="frame" x="0" y="0" width="82" height="36" />
+                                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-25" constant="82" />
+                                                                    <constraint firstAttribute="height" id="C-26" constant="36" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13" weight="medium" />
+                                                                <state key="normal" title="Dostyk">
+                                                                    <color key="titleColor" white="0.03" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <integer key="value" value="18" />
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <accessibility key="accessibilityConfiguration" identifier="secondStudio" />
+                                                                <connections>
+                                                                    <action selector="selectPin:" destination="BookingVC" eventType="touchUpInside" id="A-34" />
+                                                                </connections>
+                                                            </button>
+                                                            <button id="thirdStudio" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" tag="2">
+                                                                <rect key="frame" x="0" y="0" width="82" height="36" />
+                                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-27" constant="82" />
+                                                                    <constraint firstAttribute="height" id="C-28" constant="36" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13" weight="medium" />
+                                                                <state key="normal" title="Medeu">
+                                                                    <color key="titleColor" white="0.03" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <integer key="value" value="18" />
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <accessibility key="accessibilityConfiguration" identifier="thirdStudio" />
+                                                                <connections>
+                                                                    <action selector="selectPin:" destination="BookingVC" eventType="touchUpInside" id="A-37" />
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </view>
+                                                    <imageView id="StudioHero" userInteractionEnabled="NO" clipsSubviews="YES" contentMode="scaleAspectFill" image="studioInterior" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="160" />
+                                                        <color key="backgroundColor" white="0.94" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="8" />
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-38" firstItem="StudioHero" secondItem="StudioHero" secondAttribute="width" multiplier="0.40" />
+                                                        </constraints>
+                                                    </imageView>
+                                                    <stackView id="StudioInfo" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="4">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <label id="StudioName" text="Garden Studio" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="21" weight="semibold" />
+                                                                <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </label>
+                                                            <label id="SessionDescription" text="Pilates with Marina · 13:00" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                                                <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </label>
+                                                            <label id="StudioDistance" text="Almaty · 1.2 miles · $19.98" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                                                <color key="textColor" white="0.37" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView id="BookingActions" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="12">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <button id="bookingSelect" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="98" height="44" />
+                                                                <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-39" constant="98" />
+                                                                    <constraint firstAttribute="height" id="C-40" constant="44" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" weight="medium" />
+                                                                <state key="normal" title="Select">
+                                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <integer key="value" value="8" />
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <accessibility key="accessibilityConfiguration" identifier="bookingSelect" />
+                                                                <connections>
+                                                                    <action selector="selectClass:" destination="BookingVC" eventType="touchUpInside" id="A-41" />
+                                                                </connections>
+                                                            </button>
+                                                            <view id="SelectSpacer" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                            </view>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="top" id="C-9" firstItem="BookingStack" secondItem="BBody" secondAttribute="top" constant="6" />
+                                            <constraint firstAttribute="leading" id="C-10" firstItem="BookingStack" secondItem="BBody" secondAttribute="leading" constant="12" />
+                                            <constraint firstAttribute="trailing" id="C-11" firstItem="BookingStack" secondItem="BBody" secondAttribute="trailing" constant="-12" />
+                                            <constraint firstAttribute="bottom" id="C-12" firstItem="BookingStack" secondItem="BBody" secondAttribute="bottom" constant="-16" />
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <viewLayoutGuide id="BContent" key="contentLayoutGuide" />
+                                <viewLayoutGuide id="BFrame" key="frameLayoutGuide" />
+                                <constraints>
+                                    <constraint firstAttribute="leading" id="C-4" firstItem="BBody" secondItem="BContent" secondAttribute="leading" />
+                                    <constraint firstAttribute="top" id="C-5" firstItem="BBody" secondItem="BContent" secondAttribute="top" />
+                                    <constraint firstAttribute="trailing" id="C-6" firstItem="BBody" secondItem="BContent" secondAttribute="trailing" />
+                                    <constraint firstAttribute="bottom" id="C-7" firstItem="BBody" secondItem="BContent" secondAttribute="bottom" />
+                                    <constraint firstAttribute="width" id="C-8" firstItem="BBody" secondItem="BFrame" secondAttribute="width" />
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide id="BookingSafe" key="safeArea" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="leading" id="C-0" firstItem="BScroll" secondItem="BookingSafe" secondAttribute="leading" />
+                            <constraint firstAttribute="top" id="C-1" firstItem="BScroll" secondItem="BookingSafe" secondAttribute="top" />
+                            <constraint firstAttribute="trailing" id="C-2" firstItem="BScroll" secondItem="BookingSafe" secondAttribute="trailing" />
+                            <constraint firstAttribute="bottom" id="C-3" firstItem="BScroll" secondItem="BookingSafe" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <navigationItem id="BookingNav" key="navigationItem" title="Booking" largeTitleDisplayMode="never" />
+                    <connections>
+                        <outlet property="dateButton" destination="bookingDate" id="O-42" />
+                        <outlet property="filterButton" destination="bookingFilter" id="O-43" />
+                        <outlet property="sortButton" destination="bookingSort" id="O-44" />
+                        <outlet property="firstPin" destination="firstStudio" id="O-45" />
+                        <outlet property="secondPin" destination="secondStudio" id="O-46" />
+                        <outlet property="thirdPin" destination="thirdStudio" id="O-47" />
+                        <outlet property="heroImage" destination="StudioHero" id="O-48" />
+                        <outlet property="locationLabel" destination="StudioName" id="O-49" />
+                        <outlet property="sessionLabel" destination="SessionDescription" id="O-50" />
+                        <outlet property="distanceLabel" destination="StudioDistance" id="O-51" />
+                    </connections>
+                </viewController>
+                <placeholder id="BookingFirst" placeholderIdentifier="IBFirstResponder" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="0" y="0" />
+        </scene>
+        <scene sceneID="CheckoutScene">
+            <objects>
+                <viewController id="CheckoutVC" storyboardIdentifier="Checkout" customClass="CheckoutViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view id="CheckoutRoot" key="view" contentMode="scaleToFill">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <scrollView id="OScroll" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" translatesAutoresizingMaskIntoConstraints="NO">
+                                <rect key="frame" x="0" y="0" width="390" height="700" />
+                                <subviews>
+                                    <view id="OBody" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                        <subviews>
+                                            <stackView id="OrderStack" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="12">
+                                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                <subviews>
+                                                    <stackView id="PackagesRow" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10" alignment="center">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <label id="PackagesLabel" text="Packages" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-66" constant="104" />
+                                                                </constraints>
+                                                            </label>
+                                                            <label id="PackagesValue" text="Single class" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="left" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <color key="textColor" white="0.18" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <view id="Line1" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="1" />
+                                                        <color key="backgroundColor" white="0.9" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-67" constant="1" />
+                                                        </constraints>
+                                                    </view>
+                                                    <stackView id="ActivityRow" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10" alignment="center">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <label id="ActivityLabel" text="Activity" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-68" constant="104" />
+                                                                </constraints>
+                                                            </label>
+                                                            <label id="ActivityValue" text="Garden Studio" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="left" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <color key="textColor" white="0.18" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <view id="Line2" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="1" />
+                                                        <color key="backgroundColor" white="0.9" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-69" constant="1" />
+                                                        </constraints>
+                                                    </view>
+                                                    <stackView id="PaymentRow" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10" alignment="center">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <label id="PaymentLabel" text="Payment" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-70" constant="104" />
+                                                                </constraints>
+                                                            </label>
+                                                            <label id="PaymentValue" text="Demo card •1234" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="left" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <color key="textColor" white="0.18" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <view id="Line3" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="1" />
+                                                        <color key="backgroundColor" white="0.9" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-71" constant="1" />
+                                                        </constraints>
+                                                    </view>
+                                                    <stackView id="PromoRow" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10" alignment="center">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <label id="PromoLabel" text="Promos" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" id="C-72" constant="104" />
+                                                                </constraints>
+                                                            </label>
+                                                            <textField id="PromoField" opaque="NO" contentMode="scaleToFill" autocapitalizationType="allCharacters" placeholder="Try code FIT10" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                <rect key="frame" x="0" y="0" width="390" height="44" />
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" id="C-73" constant="44" relation="greaterThanOrEqual" />
+                                                                </constraints>
+                                                                <textInputTraits key="textInputTraits" autocapitalizationType="allCharacters" autocorrectionType="no" returnKeyType="done" />
+                                                                <connections>
+                                                                    <action selector="updateQuote" destination="CheckoutVC" eventType="editingChanged" id="PromoUpdate" />
+                                                                    <action selector="endPromoEditing:" destination="CheckoutVC" eventType="editingDidEndOnExit" id="PromoDone" />
+                                                                </connections>
+                                                                <accessibility key="accessibilityConfiguration" identifier="checkoutPromo" />
+                                                            </textField>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <label id="PromoFeedback" text="" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                                        <color key="textColor" white="0.28" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    </label>
+                                                    <view id="Line4" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="1" />
+                                                        <color key="backgroundColor" white="0.9" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-74" constant="1" />
+                                                        </constraints>
+                                                    </view>
+                                                    <label id="DemoNotice" text="This is a practice checkout. No payment will be taken." opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                                        <color key="textColor" white="0.38" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    </label>
+                                                    <view id="OrderSpace" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-75" constant="22" relation="greaterThanOrEqual" />
+                                                        </constraints>
+                                                    </view>
+                                                    <stackView id="CostStack" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="9">
+                                                        <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                        <subviews>
+                                                            <stackView id="SubtotalRow" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10" alignment="center">
+                                                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                                <subviews>
+                                                                    <label id="SubtotalLabel" text="Subtotal" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                        <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="width" id="C-76" constant="104" />
+                                                                        </constraints>
+                                                                    </label>
+                                                                    <label id="SubtotalValue" text="$19.98" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="right" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                        <color key="textColor" white="0.18" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                    </label>
+                                                                </subviews>
+                                                            </stackView>
+                                                            <stackView id="TaxesRow" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10" alignment="center">
+                                                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                                <subviews>
+                                                                    <label id="TaxesLabel" text="Demo taxes" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                        <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="width" id="C-77" constant="104" />
+                                                                        </constraints>
+                                                                    </label>
+                                                                    <label id="TaxesValue" text="$2.00" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="right" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                        <color key="textColor" white="0.18" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                    </label>
+                                                                </subviews>
+                                                            </stackView>
+                                                            <stackView id="TotalRow" axis="horizontal" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10" alignment="center">
+                                                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                                <subviews>
+                                                                    <label id="TotalLabel" text="Total" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="18" weight="semibold" />
+                                                                        <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="width" id="C-78" constant="104" />
+                                                                        </constraints>
+                                                                    </label>
+                                                                    <label id="TotalValue" text="$21.98" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="right" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="18" />
+                                                                        <color key="textColor" white="0.18" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                    </label>
+                                                                </subviews>
+                                                            </stackView>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <label id="OrderError" text="Choose another session" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                        <fontDescription key="fontDescription" type="system" pointSize="15" weight="medium" />
+                                                        <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <accessibility key="accessibilityConfiguration" identifier="checkoutStatus" />
+                                                    </label>
+                                                    <button id="checkoutPlaceOrder" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO">
+                                                        <rect key="frame" x="0" y="0" width="120" height="52" />
+                                                        <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="C-79" constant="52" relation="greaterThanOrEqual" />
+                                                        </constraints>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="15" weight="medium" />
+                                                        <state key="normal" title="Place order">
+                                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        </state>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="9" />
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <accessibility key="accessibilityConfiguration" identifier="checkoutPlaceOrder" />
+                                                        <connections>
+                                                            <action selector="placeOrder:" destination="CheckoutVC" eventType="touchUpInside" id="A-80" />
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="top" id="C-62" firstItem="OrderStack" secondItem="OBody" secondAttribute="top" constant="12" />
+                                            <constraint firstAttribute="leading" id="C-63" firstItem="OrderStack" secondItem="OBody" secondAttribute="leading" constant="20" />
+                                            <constraint firstAttribute="trailing" id="C-64" firstItem="OrderStack" secondItem="OBody" secondAttribute="trailing" constant="-20" />
+                                            <constraint firstAttribute="bottom" id="C-65" firstItem="OrderStack" secondItem="OBody" secondAttribute="bottom" constant="-16" />
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <viewLayoutGuide id="OContent" key="contentLayoutGuide" />
+                                <viewLayoutGuide id="OFrame" key="frameLayoutGuide" />
+                                <constraints>
+                                    <constraint firstAttribute="leading" id="C-56" firstItem="OBody" secondItem="OContent" secondAttribute="leading" />
+                                    <constraint firstAttribute="top" id="C-57" firstItem="OBody" secondItem="OContent" secondAttribute="top" />
+                                    <constraint firstAttribute="trailing" id="C-58" firstItem="OBody" secondItem="OContent" secondAttribute="trailing" />
+                                    <constraint firstAttribute="bottom" id="C-59" firstItem="OBody" secondItem="OContent" secondAttribute="bottom" />
+                                    <constraint firstAttribute="width" id="C-60" firstItem="OBody" secondItem="OFrame" secondAttribute="width" />
+                                    <constraint firstAttribute="height" id="C-61" firstItem="OBody" secondItem="OFrame" secondAttribute="height" relation="greaterThanOrEqual" />
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide id="CheckoutSafe" key="safeArea" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="leading" id="C-52" firstItem="OScroll" secondItem="CheckoutSafe" secondAttribute="leading" />
+                            <constraint firstAttribute="top" id="C-53" firstItem="OScroll" secondItem="CheckoutSafe" secondAttribute="top" />
+                            <constraint firstAttribute="trailing" id="C-54" firstItem="OScroll" secondItem="CheckoutSafe" secondAttribute="trailing" />
+                            <constraint firstAttribute="bottom" id="C-55" firstItem="OScroll" secondItem="CheckoutSafe" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <navigationItem id="CheckoutNav" key="navigationItem" title="Checkout" largeTitleDisplayMode="never" />
+                    <connections>
+                        <outlet property="passLabel" destination="PackagesValue" id="O-81" />
+                        <outlet property="scheduleLabel" destination="ActivityValue" id="O-82" />
+                        <outlet property="subtotalLabel" destination="SubtotalValue" id="O-83" />
+                        <outlet property="taxLabel" destination="TaxesValue" id="O-84" />
+                        <outlet property="totalLabel" destination="TotalValue" id="O-85" />
+                        <outlet property="statusLabel" destination="OrderError" id="O-86" />
+                        <outlet property="orderButton" destination="checkoutPlaceOrder" id="O-87" />
+                        <outlet property="promoField" destination="PromoField" id="O-88" />
+                        <outlet property="promoFeedback" destination="PromoFeedback" id="O-89" />
+                    </connections>
+                </viewController>
+                <placeholder id="CheckoutFirst" placeholderIdentifier="IBFirstResponder" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="455" y="0" />
+        </scene>
+        <scene sceneID="HistoryScene">
+            <objects>
+                <viewController id="HistoryVC" storyboardIdentifier="History" customClass="BookingHistoryViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view id="HistoryRoot" key="view" contentMode="scaleToFill">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <stackView id="HistoryStack" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="10">
+                                <rect key="frame" x="0" y="0" width="390" height="52" />
+                                <subviews>
+                                    <label id="HistorySummary" text="Upcoming classes" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="24" weight="semibold" />
+                                        <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                    </label>
+                                    <label id="EmptyLabel" text="Your booked classes will appear here." opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                        <rect key="frame" x="0" y="0" width="390" height="24" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                        <color key="textColor" white="0.37" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                        <accessibility key="accessibilityConfiguration" identifier="bookingEmpty" />
+                                    </label>
+                                    <tableView id="HistoryTable" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="singleLine" rowHeight="-1" estimatedRowHeight="96" sectionHeaderHeight="-1" sectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO">
+                                        <rect key="frame" x="0" y="0" width="390" height="580" />
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                        <accessibility key="accessibilityConfiguration" identifier="bookingHistoryTable" />
+                                        <prototypes>
+                                            <tableViewCell id="BookingCell" clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="BookingRow" customClass="BookingHistoryCell" customModule="FitHer" customModuleProvider="target">
+                                                <rect key="frame" x="0" y="0" width="390" height="96" />
+                                                <autoresizingMask key="autoresizingMask" />
+                                                <tableViewCellContentView id="BookingCellContent" key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="BookingCell">
+                                                    <rect key="frame" x="0" y="0" width="390" height="96" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <subviews>
+                                                        <stackView id="BookingCellStack" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" contentMode="scaleToFill" spacing="4">
+                                                            <rect key="frame" x="0" y="0" width="390" height="52" />
+                                                            <subviews>
+                                                                <label id="BookingTitle" text="Pilates · Garden Studio" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                    <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
+                                                                    <color key="textColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </label>
+                                                                <label id="BookingTimestamp" text="Fri, Dec 18 · 13:00" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                    <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                                    <color key="textColor" white="0.33" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </label>
+                                                                <label id="BookingStatus" text="Booked · $21.98" opaque="NO" userInteractionEnabled="NO" contentMode="left" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                    <rect key="frame" x="0" y="0" width="390" height="24" />
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                                                    <color key="textColor" white="0.33" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                    <constraints>
+                                                        <constraint firstAttribute="top" id="C-94" firstItem="BookingCellStack" secondItem="BookingCellContent" secondAttribute="top" constant="12" />
+                                                        <constraint firstAttribute="leading" id="C-95" firstItem="BookingCellStack" secondItem="BookingCellContent" secondAttribute="leading" constant="4" />
+                                                        <constraint firstAttribute="trailing" id="C-96" firstItem="BookingCellStack" secondItem="BookingCellContent" secondAttribute="trailing" constant="-4" />
+                                                        <constraint firstAttribute="bottom" id="C-97" firstItem="BookingCellStack" secondItem="BookingCellContent" secondAttribute="bottom" constant="-12" />
+                                                    </constraints>
+                                                </tableViewCellContentView>
+                                                <connections>
+                                                    <outlet property="titleLabel" destination="BookingTitle" id="O-98" />
+                                                    <outlet property="scheduleLabel" destination="BookingTimestamp" id="O-99" />
+                                                    <outlet property="statusLabel" destination="BookingStatus" id="O-100" />
+                                                </connections>
+                                            </tableViewCell>
+                                        </prototypes>
+                                        <connections>
+                                            <outlet property="delegate" destination="HistoryVC" id="O-101" />
+                                            <outlet property="dataSource" destination="HistoryVC" id="O-102" />
+                                        </connections>
+                                    </tableView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide id="HistorySafe" key="safeArea" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="leading" id="C-90" firstItem="HistoryStack" secondItem="HistorySafe" secondAttribute="leading" constant="16" />
+                            <constraint firstAttribute="top" id="C-91" firstItem="HistoryStack" secondItem="HistorySafe" secondAttribute="top" constant="16" />
+                            <constraint firstAttribute="trailing" id="C-92" firstItem="HistoryStack" secondItem="HistorySafe" secondAttribute="trailing" constant="-16" />
+                            <constraint firstAttribute="bottom" id="C-93" firstItem="HistoryStack" secondItem="HistorySafe" secondAttribute="bottom" constant="-16" />
+                        </constraints>
+                    </view>
+                    <navigationItem id="HistoryNav" key="navigationItem" title="Booking history" largeTitleDisplayMode="never" />
+                    <connections>
+                        <outlet property="summaryLabel" destination="HistorySummary" id="O-103" />
+                        <outlet property="emptyLabel" destination="EmptyLabel" id="O-104" />
+                        <outlet property="tableView" destination="HistoryTable" id="O-105" />
+                    </connections>
+                </viewController>
+                <placeholder id="HistoryFirst" placeholderIdentifier="IBFirstResponder" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="910" y="0" />
+        </scene>
+    </scenes>
+    <resources>
+        <image name="studioMap" width="390" height="195" />
+        <image name="studioInterior" width="390" height="195" />
+    </resources>
+</document>
