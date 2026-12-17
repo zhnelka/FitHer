@@ -1,0 +1,511 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D8D5F16AF11E7BAD6F3AE961 /* Kingfisher in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = 166E7CEAB81570CC3947CA0A /* Kingfisher product */;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7225CF75A20BD78CF91471F7 /* FitHerTests proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57B05344FEA41C87D95A43F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5299411A485530114AEFC310;
+			remoteInfo = FitHer;
+		};
+		B8FBD48669A20C9AC20528F1 /* FitHerUITests proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57B05344FEA41C87D95A43F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5299411A485530114AEFC310;
+			remoteInfo = FitHer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		55A257076BC4F709FDE68DB3 /* FitHer.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = FitHer.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6DB6789D01A742344120B413 /* FitHerTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = FitHerTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		78D09D11E1A7C575102B08D3 /* FitHerUITests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = FitHerUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		01280B5B0489C57C2A29E91F /* FitHer folder */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitHer;
+			sourceTree = "<group>";
+		};
+		9F658C9448FB8EEFBF55ADAF /* FitHerTests folder */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitHerTests;
+			sourceTree = "<group>";
+		};
+		C40E1D868A570574B97250B9 /* FitHerUITests folder */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitHerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A955B3C39E0C904E3F0262CE /* FitHer Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8D5F16AF11E7BAD6F3AE961 /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9B14B8D35010F550CCF884B /* FitHerTests Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		27AF6C8D588034CAB1F0584B /* FitHerUITests Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CA19C178C7FD514AE3261424 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				55A257076BC4F709FDE68DB3 /* FitHer.app */,
+				6DB6789D01A742344120B413 /* FitHerTests.xctest */,
+				78D09D11E1A7C575102B08D3 /* FitHerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8767E23C598D6E1A06745AB0 /* Main group */ = {
+			isa = PBXGroup;
+			children = (
+				01280B5B0489C57C2A29E91F /* FitHer folder */,
+				9F658C9448FB8EEFBF55ADAF /* FitHerTests folder */,
+				C40E1D868A570574B97250B9 /* FitHerUITests folder */,
+				CA19C178C7FD514AE3261424 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5299411A485530114AEFC310 /* FitHer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB30C02E2E61B8A5F1384648 /* FitHer configs */;
+			buildPhases = (
+				0A52EA706FFD79529A9D5837 /* FitHer Sources */,
+				A955B3C39E0C904E3F0262CE /* FitHer Frameworks */,
+				C6870BC9A442A58AED2778EB /* FitHer Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				01280B5B0489C57C2A29E91F /* FitHer folder */,
+			);
+			name = FitHer;
+			packageProductDependencies = (
+				166E7CEAB81570CC3947CA0A /* Kingfisher product */,
+			);
+			productName = FitHer;
+			productReference = 55A257076BC4F709FDE68DB3 /* FitHer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6B5919C371D91B2FF3CDF8EE /* FitHerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7EC9190B67171AE3A7F8C2A0 /* FitHerTests configs */;
+			buildPhases = (
+				A87A770BFDD08C6BE4FA8E66 /* FitHerTests Sources */,
+				F9B14B8D35010F550CCF884B /* FitHerTests Frameworks */,
+				C64B6EFD26BA0F106F17406D /* FitHerTests Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4ECC3790CF01C433E01D095F /* FitHerTests dependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9F658C9448FB8EEFBF55ADAF /* FitHerTests folder */,
+			);
+			name = FitHerTests;
+			packageProductDependencies = (
+			);
+			productName = FitHerTests;
+			productReference = 6DB6789D01A742344120B413 /* FitHerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C2134CB4C4E8F97D43F7D9D3 /* FitHerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8BE977FAFDCAECA7C695110B /* FitHerUITests configs */;
+			buildPhases = (
+				B95C6FE0536A10BF94138922 /* FitHerUITests Sources */,
+				27AF6C8D588034CAB1F0584B /* FitHerUITests Frameworks */,
+				CB7E0C743865AEC752FFC296 /* FitHerUITests Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88D7F7B161142E4E570EEB81 /* FitHerUITests dependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C40E1D868A570574B97250B9 /* FitHerUITests folder */,
+			);
+			name = FitHerUITests;
+			packageProductDependencies = (
+			);
+			productName = FitHerUITests;
+			productReference = 78D09D11E1A7C575102B08D3 /* FitHerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		57B05344FEA41C87D95A43F4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					5299411A485530114AEFC310 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					6B5919C371D91B2FF3CDF8EE = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 5299411A485530114AEFC310;
+					};
+					C2134CB4C4E8F97D43F7D9D3 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 5299411A485530114AEFC310;
+					};
+				};
+			};
+			buildConfigurationList = 8B8AAF10928DC550C87DB9A1 /* Project configs */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			packageReferences = (
+				161D719B5A15B71FFBF1417F /* Kingfisher package */,
+			);
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8767E23C598D6E1A06745AB0 /* Main group */;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CA19C178C7FD514AE3261424 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5299411A485530114AEFC310 /* FitHer */,
+				6B5919C371D91B2FF3CDF8EE /* FitHerTests */,
+				C2134CB4C4E8F97D43F7D9D3 /* FitHerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C6870BC9A442A58AED2778EB /* FitHer Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C64B6EFD26BA0F106F17406D /* FitHerTests Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB7E0C743865AEC752FFC296 /* FitHerUITests Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A52EA706FFD79529A9D5837 /* FitHer Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A87A770BFDD08C6BE4FA8E66 /* FitHerTests Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B95C6FE0536A10BF94138922 /* FitHerUITests Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4ECC3790CF01C433E01D095F /* FitHerTests dependency */ = {
+			isa = PBXTargetDependency;
+			target = 5299411A485530114AEFC310 /* FitHer */;
+			targetProxy = 7225CF75A20BD78CF91471F7 /* FitHerTests proxy */;
+		};
+		88D7F7B161142E4E570EEB81 /* FitHerUITests dependency */ = {
+			isa = PBXTargetDependency;
+			target = 5299411A485530114AEFC310 /* FitHer */;
+			targetProxy = B8FBD48669A20C9AC20528F1 /* FitHerUITests proxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2B7D4E19159FAA2222BE96C1 /* FitHer Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = fitHer;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.fither.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		76D9584C03571BBA952350D0 /* FitHer Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = fitHer;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.fither.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		0B4922EE924A433C28207101 /* FitHerTests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.fither.FitHerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitHer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitHer";
+			};
+			name = Debug;
+		};
+		C797263C4CE2404D5F1A2320 /* FitHerTests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.fither.FitHerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitHer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitHer";
+			};
+			name = Release;
+		};
+		19C25FB31B20F588CA30F19B /* FitHerUITests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.fither.FitHerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_TARGET_NAME = FitHer;
+			};
+			name = Debug;
+		};
+		7C276528AFABFFD8F90F3707 /* FitHerUITests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.fither.FitHerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_TARGET_NAME = FitHer;
+			};
+			name = Release;
+		};
+		94716D665B64182E16D43EF1 /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E6C7B4BF4E8869E0AA27BD9E /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CB30C02E2E61B8A5F1384648 /* FitHer configs */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B7D4E19159FAA2222BE96C1 /* FitHer Debug */,
+				76D9584C03571BBA952350D0 /* FitHer Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7EC9190B67171AE3A7F8C2A0 /* FitHerTests configs */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B4922EE924A433C28207101 /* FitHerTests Debug */,
+				C797263C4CE2404D5F1A2320 /* FitHerTests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8BE977FAFDCAECA7C695110B /* FitHerUITests configs */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19C25FB31B20F588CA30F19B /* FitHerUITests Debug */,
+				7C276528AFABFFD8F90F3707 /* FitHerUITests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B8AAF10928DC550C87DB9A1 /* Project configs */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94716D665B64182E16D43EF1 /* Project Debug */,
+				E6C7B4BF4E8869E0AA27BD9E /* Project Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		161D719B5A15B71FFBF1417F /* Kingfisher package */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = exactVersion;
+				version = 8.6.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		166E7CEAB81570CC3947CA0A /* Kingfisher product */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 161D719B5A15B71FFBF1417F /* Kingfisher package */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 57B05344FEA41C87D95A43F4 /* Project object */;
+}
