@@ -1,0 +1,1147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Welcome">
+  <device id="retina6_12" orientation="portrait" appearance="light" />
+  <dependencies>
+    <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721" />
+    <capability name="Safe area layout guides" minToolsVersion="9.0" />
+    <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+  </dependencies>
+  <scenes>
+    <scene sceneID="q00001">
+      <objects>
+        <viewController id="Welcome" storyboardIdentifier="Welcome" customClass="WelcomeViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+          <view id="q00003" key="view" contentMode="scaleToFill">
+            <rect key="frame" x="0" y="0" width="393" height="852" />
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+            <viewLayoutGuide id="q00004" key="safeArea" />
+            <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+            <subviews>
+              <scrollView id="q00005" translatesAutoresizingMaskIntoConstraints="NO" showsVerticalScrollIndicator="NO" keyboardDismissMode="onDrag">
+                <subviews>
+                  <view id="q00010" translatesAutoresizingMaskIntoConstraints="NO">
+                    <subviews>
+                      <stackView id="q00016" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
+                        <subviews>
+                          <label id="q00023" translatesAutoresizingMaskIntoConstraints="NO" text="FitHer" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="bold" pointSize="25" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <view id="q00024" translatesAutoresizingMaskIntoConstraints="NO">
+                            <constraints>
+                              <constraint id="q00025" firstAttribute="height" constant="4" />
+                            </constraints>
+                          </view>
+                          <imageView id="q00026" translatesAutoresizingMaskIntoConstraints="NO" image="logo" contentMode="scaleAspectFit" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                            <constraints>
+                              <constraint id="q00027" firstAttribute="height" constant="191" />
+                            </constraints>
+                          </imageView>
+                          <view id="q00028" translatesAutoresizingMaskIntoConstraints="NO">
+                            <constraints>
+                              <constraint id="q00029" firstAttribute="height" constant="6" />
+                            </constraints>
+                          </view>
+                          <label id="q00030" translatesAutoresizingMaskIntoConstraints="NO" text="Create an account" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00031" translatesAutoresizingMaskIntoConstraints="NO" text="Enter your email to set up your local profile" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <view id="q00032" translatesAutoresizingMaskIntoConstraints="NO">
+                            <constraints>
+                              <constraint id="q00033" firstAttribute="height" constant="3" />
+                            </constraints>
+                          </view>
+                          <textField id="q00034" translatesAutoresizingMaskIntoConstraints="NO" borderStyle="roundedRect" placeholder="email@domain.com" clearButtonMode="whileEditing">
+                            <constraints>
+                              <constraint id="q00035" firstAttribute="height" constant="44" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="15" />
+                            <textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="emailAddress" returnKeyType="go" textContentType="email" />
+                            <accessibility key="accessibilityConfiguration" identifier="welcome.email" />
+                          </textField>
+                          <label id="q00037" translatesAutoresizingMaskIntoConstraints="NO" text="Enter a valid email address." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
+                            <color key="textColor" red="0.6627450980392157" green="0.16862745098039217" blue="0.17647058823529413" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <button id="q00039" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                            <constraints>
+                              <constraint id="q00040" firstAttribute="height" constant="44" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15" />
+                            <state key="normal" title="Continue">
+                              <color key="titleColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <color key="backgroundColor" red="0.03137254901960784" green="0.03137254901960784" blue="0.03137254901960784" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="8" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                              <action id="q00041" selector="continueWithEmail:" destination="Welcome" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="welcome.continue" />
+                          </button>
+                          <stackView id="q00042" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="10" alignment="center">
+                            <subviews>
+                              <view id="q00043" translatesAutoresizingMaskIntoConstraints="NO">
+                                <constraints>
+                                  <constraint id="q00044" firstAttribute="height" constant="1" />
+                                </constraints>
+                                <color key="backgroundColor" red="0.8862745098039215" green="0.8862745098039215" blue="0.8862745098039215" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                              </view>
+                              <label id="q00045" translatesAutoresizingMaskIntoConstraints="NO" text="or" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
+                                <color key="textColor" red="0.44313725490196076" green="0.44313725490196076" blue="0.44313725490196076" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                              </label>
+                              <view id="q00046" translatesAutoresizingMaskIntoConstraints="NO">
+                                <constraints>
+                                  <constraint id="q00047" firstAttribute="height" constant="1" />
+                                </constraints>
+                                <color key="backgroundColor" red="0.8862745098039215" green="0.8862745098039215" blue="0.8862745098039215" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                              </view>
+                            </subviews>
+                            <constraints>
+                              <constraint id="q00048" firstItem="q00043" firstAttribute="width" secondItem="q00046" secondAttribute="width" />
+                            </constraints>
+                          </stackView>
+                          <button id="q00049" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                            <constraints>
+                              <constraint id="q00050" firstAttribute="height" constant="44" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                            <state key="normal" title="Continue as guest">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <color key="backgroundColor" red="0.9450980392156862" green="0.9450980392156862" blue="0.9450980392156862" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="8" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                              <action id="q00051" selector="useGuest:" destination="Welcome" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="welcome.guest" />
+                          </button>
+                          <button id="q00052" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
+                            <constraints>
+                              <constraint id="q00053" firstAttribute="height" constant="36" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
+                            <state key="normal" title="About your data">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <connections>
+                              <action id="q00054" selector="showPrivacy:" destination="Welcome" eventType="touchUpInside" />
+                            </connections>
+                          </button>
+                        </subviews>
+                      </stackView>
+                    </subviews>
+                    <constraints>
+                      <constraint id="q00018" firstItem="q00016" firstAttribute="top" secondItem="q00010" secondAttribute="top" constant="20" relation="greaterThanOrEqual" />
+                      <constraint id="q00019" firstItem="q00016" firstAttribute="bottom" secondItem="q00010" secondAttribute="bottom" constant="-20" relation="lessThanOrEqual" />
+                      <constraint id="q00020" firstItem="q00016" firstAttribute="centerY" secondItem="q00010" secondAttribute="centerY" />
+                      <constraint id="q00021" firstItem="q00016" firstAttribute="leading" secondItem="q00010" secondAttribute="leading" constant="32" />
+                      <constraint id="q00022" firstItem="q00016" firstAttribute="trailing" secondItem="q00010" secondAttribute="trailing" constant="-32" />
+                    </constraints>
+                  </view>
+                </subviews>
+                <constraints>
+                  <constraint id="q00011" firstItem="q00010" firstAttribute="top" secondItem="q00005" secondAttribute="top" />
+                  <constraint id="q00012" firstItem="q00010" firstAttribute="leading" secondItem="q00005" secondAttribute="leading" />
+                  <constraint id="q00013" firstItem="q00010" firstAttribute="bottom" secondItem="q00005" secondAttribute="bottom" />
+                  <constraint id="q00014" firstItem="q00010" firstAttribute="trailing" secondItem="q00005" secondAttribute="trailing" />
+                  <constraint id="q00015" firstItem="q00010" firstAttribute="width" secondItem="q00005" secondAttribute="width" />
+                  <constraint id="q00017" firstItem="q00010" firstAttribute="height" secondItem="q00005" secondAttribute="height" priority="240" />
+                </constraints>
+              </scrollView>
+            </subviews>
+            <constraints>
+              <constraint id="q00006" firstItem="q00005" firstAttribute="top" secondItem="q00004" secondAttribute="top" />
+              <constraint id="q00007" firstItem="q00005" firstAttribute="leading" secondItem="q00004" secondAttribute="leading" />
+              <constraint id="q00008" firstItem="q00005" firstAttribute="bottom" secondItem="q00004" secondAttribute="bottom" />
+              <constraint id="q00009" firstItem="q00005" firstAttribute="trailing" secondItem="q00004" secondAttribute="trailing" />
+            </constraints>
+          </view>
+          <connections>
+            <outlet id="q00036" property="emailField" destination="q00034" />
+            <outlet id="q00038" property="validationLabel" destination="q00037" />
+          </connections>
+        </viewController>
+        <placeholder id="q00002" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="0" y="0" />
+    </scene>
+    <scene sceneID="q00055">
+      <objects>
+        <tabBarController id="Tabs" storyboardIdentifier="Tabs" sceneMemberID="viewController">
+          <tabBar id="q00057" key="tabBar" contentMode="scaleToFill">
+            <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+          </tabBar>
+          <connections>
+            <segue id="q00058" destination="DiscoverNav" kind="relationship" relationship="viewControllers" />
+            <segue id="q00064" destination="CommunityNav" kind="relationship" relationship="viewControllers" />
+            <segue id="q00070" destination="ProfileNav" kind="relationship" relationship="viewControllers" />
+          </connections>
+        </tabBarController>
+        <placeholder id="q00056" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="850" y="0" />
+    </scene>
+    <scene sceneID="q00059">
+      <objects>
+        <navigationController id="DiscoverNav" storyboardIdentifier="DiscoverNav" sceneMemberID="viewController">
+          <tabBarItem id="q00061" key="tabBarItem" title="Discover" image="safari" catalog="system" />
+          <navigationBar id="q00062" key="navigationBar" contentMode="scaleToFill" />
+          <connections>
+            <segue id="q00063" destination="Discover" kind="relationship" relationship="rootViewController" />
+          </connections>
+        </navigationController>
+        <placeholder id="q00060" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="1700" y="0" />
+    </scene>
+    <scene sceneID="q00065">
+      <objects>
+        <navigationController id="CommunityNav" storyboardIdentifier="CommunityNav" sceneMemberID="viewController">
+          <tabBarItem id="q00067" key="tabBarItem" title="Feed" image="bell" catalog="system" />
+          <navigationBar id="q00068" key="navigationBar" contentMode="scaleToFill" />
+          <connections>
+            <segue id="q00069" destination="FeedReference" kind="relationship" relationship="rootViewController" />
+          </connections>
+        </navigationController>
+        <placeholder id="q00066" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="2550" y="0" />
+    </scene>
+    <scene sceneID="q00071">
+      <objects>
+        <navigationController id="ProfileNav" storyboardIdentifier="ProfileNav" sceneMemberID="viewController">
+          <tabBarItem id="q00073" key="tabBarItem" title="Profile" image="person" catalog="system" />
+          <navigationBar id="q00074" key="navigationBar" contentMode="scaleToFill" />
+          <connections>
+            <segue id="q00075" destination="Profile" kind="relationship" relationship="rootViewController" />
+          </connections>
+        </navigationController>
+        <placeholder id="q00072" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="0" y="980" />
+    </scene>
+    <scene sceneID="q00076">
+      <objects>
+        <viewControllerPlaceholder id="FeedReference" storyboardIdentifier="FeedReference" sceneMemberID="viewController" storyboardName="Community" referencedIdentifier="Feed" />
+        <placeholder id="q00077" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="850" y="980" />
+    </scene>
+    <scene sceneID="q00078">
+      <objects>
+        <viewController id="Discover" storyboardIdentifier="Discover" customClass="DiscoverViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+          <view id="q00080" key="view" contentMode="scaleToFill">
+            <rect key="frame" x="0" y="0" width="393" height="852" />
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+            <viewLayoutGuide id="q00081" key="safeArea" />
+            <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+            <subviews>
+              <scrollView id="q00082" translatesAutoresizingMaskIntoConstraints="NO" showsVerticalScrollIndicator="NO" keyboardDismissMode="onDrag">
+                <subviews>
+                  <view id="q00087" translatesAutoresizingMaskIntoConstraints="NO">
+                    <subviews>
+                      <stackView id="q00093" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="9">
+                        <subviews>
+                          <button id="q00098" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES" contentHorizontalAlignment="leading">
+                            <constraints>
+                              <constraint id="q00099" firstAttribute="height" constant="38" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                            <state key="normal" title="  Search" image="magnifyingglass" catalog="system">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <color key="tintColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="15" />
+                            <color key="backgroundColor" red="0.9450980392156862" green="0.9450980392156862" blue="0.9450980392156862" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="8" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                              <action id="q00100" selector="browseLibrary:" destination="Discover" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="discover.search" />
+                            <inset key="contentEdgeInsets" minX="12" minY="0" maxX="10" maxY="0" />
+                          </button>
+                          <stackView id="q00101" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="6" distribution="fillEqually">
+                            <subviews>
+                              <button id="q00102" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                                <constraints>
+                                  <constraint id="q00103" firstAttribute="height" constant="34" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
+                                <state key="normal" title=" Favorites" image="heart" catalog="system">
+                                  <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                </state>
+                                <color key="tintColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="12" />
+                                <color key="backgroundColor" red="0.9725490196078431" green="0.9725490196078431" blue="0.9725490196078431" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <userDefinedRuntimeAttributes>
+                                  <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <real key="value" value="8" />
+                                  </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                  <action id="q00104" selector="showFavorites:" destination="Discover" eventType="touchUpInside" />
+                                </connections>
+                                <accessibility key="accessibilityConfiguration" identifier="discover.favorites" />
+                              </button>
+                              <button id="q00105" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                                <constraints>
+                                  <constraint id="q00106" firstAttribute="height" constant="34" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
+                                <state key="normal" title=" History" image="clock" catalog="system">
+                                  <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                </state>
+                                <color key="tintColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="12" />
+                                <color key="backgroundColor" red="0.9725490196078431" green="0.9725490196078431" blue="0.9725490196078431" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <userDefinedRuntimeAttributes>
+                                  <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <real key="value" value="8" />
+                                  </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                  <action id="q00107" selector="showHistory:" destination="Discover" eventType="touchUpInside" />
+                                </connections>
+                                <accessibility key="accessibilityConfiguration" identifier="discover.history" />
+                              </button>
+                              <button id="q00108" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                                <constraints>
+                                  <constraint id="q00109" firstAttribute="height" constant="34" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
+                                <state key="normal" title=" Instructors" image="person.2" catalog="system">
+                                  <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                </state>
+                                <color key="tintColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="12" />
+                                <color key="backgroundColor" red="0.9725490196078431" green="0.9725490196078431" blue="0.9725490196078431" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <userDefinedRuntimeAttributes>
+                                  <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                    <real key="value" value="8" />
+                                  </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                  <action id="q00110" selector="showInstructors:" destination="Discover" eventType="touchUpInside" />
+                                </connections>
+                                <accessibility key="accessibilityConfiguration" identifier="discover.instructors" />
+                              </button>
+                            </subviews>
+                          </stackView>
+                          <view id="q00111" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
+                            <constraints>
+                              <constraint id="q00112" firstAttribute="height" constant="141" />
+                              <constraint id="q00114" firstItem="q00113" firstAttribute="top" secondItem="q00111" secondAttribute="top" />
+                              <constraint id="q00115" firstItem="q00113" firstAttribute="leading" secondItem="q00111" secondAttribute="leading" />
+                              <constraint id="q00116" firstItem="q00113" firstAttribute="bottom" secondItem="q00111" secondAttribute="bottom" />
+                              <constraint id="q00117" firstItem="q00113" firstAttribute="trailing" secondItem="q00111" secondAttribute="trailing" />
+                              <constraint id="q00119" firstItem="q00118" firstAttribute="leading" secondItem="q00111" secondAttribute="leading" constant="20" />
+                              <constraint id="q00120" firstItem="q00118" firstAttribute="centerY" secondItem="q00111" secondAttribute="centerY" />
+                              <constraint id="q00123" firstItem="q00121" firstAttribute="top" secondItem="q00111" secondAttribute="top" />
+                              <constraint id="q00124" firstItem="q00121" firstAttribute="leading" secondItem="q00111" secondAttribute="leading" />
+                              <constraint id="q00125" firstItem="q00121" firstAttribute="bottom" secondItem="q00111" secondAttribute="bottom" />
+                              <constraint id="q00126" firstItem="q00121" firstAttribute="trailing" secondItem="q00111" secondAttribute="trailing" />
+                            </constraints>
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="9" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <subviews>
+                              <imageView id="q00113" translatesAutoresizingMaskIntoConstraints="NO" image="nutrition" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249" />
+                              <label id="q00118" translatesAutoresizingMaskIntoConstraints="NO" text="Nutrition" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="22" />
+                                <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                              </label>
+                              <button id="q00121" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
+                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                <state key="normal" title="">
+                                  <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                </state>
+                                <connections>
+                                  <action id="q00122" selector="showNutrition:" destination="Discover" eventType="touchUpInside" />
+                                </connections>
+                                <accessibility key="accessibilityConfiguration" identifier="discover.nutrition" label="Nutrition" />
+                              </button>
+                            </subviews>
+                          </view>
+                          <button id="q00127" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentHorizontalAlignment="left">
+                            <constraints>
+                              <constraint id="q00128" firstAttribute="height" constant="32" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18" />
+                            <state key="normal" title="Instructors   ›">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <connections>
+                              <action id="q00129" selector="showInstructors:" destination="Discover" eventType="touchUpInside" />
+                            </connections>
+                          </button>
+                          <scrollView id="q00130" translatesAutoresizingMaskIntoConstraints="NO" showsHorizontalScrollIndicator="NO" alwaysBounceHorizontal="NO" contentMode="scaleToFill">
+                            <constraints>
+                              <constraint id="q00131" firstAttribute="height" constant="99" />
+                              <constraint id="q00133" firstItem="q00132" firstAttribute="top" secondItem="q00130" secondAttribute="top" />
+                              <constraint id="q00134" firstItem="q00132" firstAttribute="leading" secondItem="q00130" secondAttribute="leading" />
+                              <constraint id="q00135" firstItem="q00132" firstAttribute="bottom" secondItem="q00130" secondAttribute="bottom" />
+                              <constraint id="q00136" firstItem="q00132" firstAttribute="trailing" secondItem="q00130" secondAttribute="trailing" />
+                              <constraint id="q00137" firstItem="q00132" firstAttribute="height" secondItem="q00130" secondAttribute="height" />
+                            </constraints>
+                            <subviews>
+                              <stackView id="q00132" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="14">
+                                <subviews>
+                                  <view id="q00138" translatesAutoresizingMaskIntoConstraints="NO">
+                                    <constraints>
+                                      <constraint id="q00139" firstAttribute="width" constant="76" />
+                                      <constraint id="q00141" firstItem="q00140" firstAttribute="top" secondItem="q00138" secondAttribute="top" />
+                                      <constraint id="q00142" firstItem="q00140" firstAttribute="leading" secondItem="q00138" secondAttribute="leading" />
+                                      <constraint id="q00143" firstItem="q00140" firstAttribute="trailing" secondItem="q00138" secondAttribute="trailing" />
+                                      <constraint id="q00150" firstItem="q00148" firstAttribute="top" secondItem="q00138" secondAttribute="top" />
+                                      <constraint id="q00151" firstItem="q00148" firstAttribute="leading" secondItem="q00138" secondAttribute="leading" />
+                                      <constraint id="q00152" firstItem="q00148" firstAttribute="bottom" secondItem="q00138" secondAttribute="bottom" />
+                                      <constraint id="q00153" firstItem="q00148" firstAttribute="trailing" secondItem="q00138" secondAttribute="trailing" />
+                                    </constraints>
+                                    <subviews>
+                                      <stackView id="q00140" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="4" alignment="center">
+                                        <subviews>
+                                          <imageView id="q00144" translatesAutoresizingMaskIntoConstraints="NO" image="marina" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                                            <constraints>
+                                              <constraint id="q00145" firstAttribute="width" constant="74" />
+                                              <constraint id="q00146" firstAttribute="height" constant="74" />
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="37" />
+                                              </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                          </imageView>
+                                          <label id="q00147" translatesAutoresizingMaskIntoConstraints="NO" text="Marina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                        </subviews>
+                                      </stackView>
+                                      <button id="q00148" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="0">
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <state key="normal" title="">
+                                          <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <connections>
+                                          <action id="q00149" selector="selectInstructor:" destination="Discover" eventType="touchUpInside" />
+                                        </connections>
+                                        <accessibility key="accessibilityConfiguration" label="Marina" />
+                                      </button>
+                                    </subviews>
+                                  </view>
+                                  <view id="q00154" translatesAutoresizingMaskIntoConstraints="NO">
+                                    <constraints>
+                                      <constraint id="q00155" firstAttribute="width" constant="76" />
+                                      <constraint id="q00157" firstItem="q00156" firstAttribute="top" secondItem="q00154" secondAttribute="top" />
+                                      <constraint id="q00158" firstItem="q00156" firstAttribute="leading" secondItem="q00154" secondAttribute="leading" />
+                                      <constraint id="q00159" firstItem="q00156" firstAttribute="trailing" secondItem="q00154" secondAttribute="trailing" />
+                                      <constraint id="q00166" firstItem="q00164" firstAttribute="top" secondItem="q00154" secondAttribute="top" />
+                                      <constraint id="q00167" firstItem="q00164" firstAttribute="leading" secondItem="q00154" secondAttribute="leading" />
+                                      <constraint id="q00168" firstItem="q00164" firstAttribute="bottom" secondItem="q00154" secondAttribute="bottom" />
+                                      <constraint id="q00169" firstItem="q00164" firstAttribute="trailing" secondItem="q00154" secondAttribute="trailing" />
+                                    </constraints>
+                                    <subviews>
+                                      <stackView id="q00156" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="4" alignment="center">
+                                        <subviews>
+                                          <imageView id="q00160" translatesAutoresizingMaskIntoConstraints="NO" image="darina" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                                            <constraints>
+                                              <constraint id="q00161" firstAttribute="width" constant="74" />
+                                              <constraint id="q00162" firstAttribute="height" constant="74" />
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="37" />
+                                              </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                          </imageView>
+                                          <label id="q00163" translatesAutoresizingMaskIntoConstraints="NO" text="Darina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                        </subviews>
+                                      </stackView>
+                                      <button id="q00164" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="1">
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <state key="normal" title="">
+                                          <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <connections>
+                                          <action id="q00165" selector="selectInstructor:" destination="Discover" eventType="touchUpInside" />
+                                        </connections>
+                                        <accessibility key="accessibilityConfiguration" label="Darina" />
+                                      </button>
+                                    </subviews>
+                                  </view>
+                                  <view id="q00170" translatesAutoresizingMaskIntoConstraints="NO">
+                                    <constraints>
+                                      <constraint id="q00171" firstAttribute="width" constant="76" />
+                                      <constraint id="q00173" firstItem="q00172" firstAttribute="top" secondItem="q00170" secondAttribute="top" />
+                                      <constraint id="q00174" firstItem="q00172" firstAttribute="leading" secondItem="q00170" secondAttribute="leading" />
+                                      <constraint id="q00175" firstItem="q00172" firstAttribute="trailing" secondItem="q00170" secondAttribute="trailing" />
+                                      <constraint id="q00182" firstItem="q00180" firstAttribute="top" secondItem="q00170" secondAttribute="top" />
+                                      <constraint id="q00183" firstItem="q00180" firstAttribute="leading" secondItem="q00170" secondAttribute="leading" />
+                                      <constraint id="q00184" firstItem="q00180" firstAttribute="bottom" secondItem="q00170" secondAttribute="bottom" />
+                                      <constraint id="q00185" firstItem="q00180" firstAttribute="trailing" secondItem="q00170" secondAttribute="trailing" />
+                                    </constraints>
+                                    <subviews>
+                                      <stackView id="q00172" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="4" alignment="center">
+                                        <subviews>
+                                          <imageView id="q00176" translatesAutoresizingMaskIntoConstraints="NO" image="aya" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                                            <constraints>
+                                              <constraint id="q00177" firstAttribute="width" constant="74" />
+                                              <constraint id="q00178" firstAttribute="height" constant="74" />
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="37" />
+                                              </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                          </imageView>
+                                          <label id="q00179" translatesAutoresizingMaskIntoConstraints="NO" text="Aya" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                        </subviews>
+                                      </stackView>
+                                      <button id="q00180" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="2">
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <state key="normal" title="">
+                                          <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <connections>
+                                          <action id="q00181" selector="selectInstructor:" destination="Discover" eventType="touchUpInside" />
+                                        </connections>
+                                        <accessibility key="accessibilityConfiguration" label="Aya" />
+                                      </button>
+                                    </subviews>
+                                  </view>
+                                  <view id="q00186" translatesAutoresizingMaskIntoConstraints="NO">
+                                    <constraints>
+                                      <constraint id="q00187" firstAttribute="width" constant="76" />
+                                      <constraint id="q00189" firstItem="q00188" firstAttribute="top" secondItem="q00186" secondAttribute="top" />
+                                      <constraint id="q00190" firstItem="q00188" firstAttribute="leading" secondItem="q00186" secondAttribute="leading" />
+                                      <constraint id="q00191" firstItem="q00188" firstAttribute="trailing" secondItem="q00186" secondAttribute="trailing" />
+                                      <constraint id="q00198" firstItem="q00196" firstAttribute="top" secondItem="q00186" secondAttribute="top" />
+                                      <constraint id="q00199" firstItem="q00196" firstAttribute="leading" secondItem="q00186" secondAttribute="leading" />
+                                      <constraint id="q00200" firstItem="q00196" firstAttribute="bottom" secondItem="q00186" secondAttribute="bottom" />
+                                      <constraint id="q00201" firstItem="q00196" firstAttribute="trailing" secondItem="q00186" secondAttribute="trailing" />
+                                    </constraints>
+                                    <subviews>
+                                      <stackView id="q00188" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="4" alignment="center">
+                                        <subviews>
+                                          <imageView id="q00192" translatesAutoresizingMaskIntoConstraints="NO" image="zarina" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                                            <constraints>
+                                              <constraint id="q00193" firstAttribute="width" constant="74" />
+                                              <constraint id="q00194" firstAttribute="height" constant="74" />
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="37" />
+                                              </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                          </imageView>
+                                          <label id="q00195" translatesAutoresizingMaskIntoConstraints="NO" text="Zarina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                        </subviews>
+                                      </stackView>
+                                      <button id="q00196" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="3">
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <state key="normal" title="">
+                                          <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <connections>
+                                          <action id="q00197" selector="selectInstructor:" destination="Discover" eventType="touchUpInside" />
+                                        </connections>
+                                        <accessibility key="accessibilityConfiguration" label="Zarina" />
+                                      </button>
+                                    </subviews>
+                                  </view>
+                                </subviews>
+                              </stackView>
+                            </subviews>
+                          </scrollView>
+                          <button id="q00202" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="99" contentHorizontalAlignment="left">
+                            <constraints>
+                              <constraint id="q00203" firstAttribute="height" constant="32" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18" />
+                            <state key="normal" title="Schedule   ›">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <connections>
+                              <action id="q00204" selector="pickClass:" destination="Discover" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="discover.schedule" />
+                          </button>
+                          <scrollView id="q00205" translatesAutoresizingMaskIntoConstraints="NO" showsHorizontalScrollIndicator="NO" alwaysBounceHorizontal="NO" contentMode="scaleToFill">
+                            <constraints>
+                              <constraint id="q00206" firstAttribute="height" constant="211" />
+                              <constraint id="q00208" firstItem="q00207" firstAttribute="top" secondItem="q00205" secondAttribute="top" />
+                              <constraint id="q00209" firstItem="q00207" firstAttribute="leading" secondItem="q00205" secondAttribute="leading" />
+                              <constraint id="q00210" firstItem="q00207" firstAttribute="bottom" secondItem="q00205" secondAttribute="bottom" />
+                              <constraint id="q00211" firstItem="q00207" firstAttribute="trailing" secondItem="q00205" secondAttribute="trailing" />
+                              <constraint id="q00212" firstItem="q00207" firstAttribute="height" secondItem="q00205" secondAttribute="height" />
+                            </constraints>
+                            <subviews>
+                              <stackView id="q00207" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="12">
+                                <subviews>
+                                  <view id="q00213" translatesAutoresizingMaskIntoConstraints="NO">
+                                    <constraints>
+                                      <constraint id="q00214" firstAttribute="width" constant="145" />
+                                      <constraint id="q00216" firstItem="q00215" firstAttribute="top" secondItem="q00213" secondAttribute="top" />
+                                      <constraint id="q00217" firstItem="q00215" firstAttribute="leading" secondItem="q00213" secondAttribute="leading" />
+                                      <constraint id="q00218" firstItem="q00215" firstAttribute="trailing" secondItem="q00213" secondAttribute="trailing" />
+                                      <constraint id="q00226" firstItem="q00224" firstAttribute="top" secondItem="q00213" secondAttribute="top" />
+                                      <constraint id="q00227" firstItem="q00224" firstAttribute="leading" secondItem="q00213" secondAttribute="leading" />
+                                      <constraint id="q00228" firstItem="q00224" firstAttribute="bottom" secondItem="q00213" secondAttribute="bottom" />
+                                      <constraint id="q00229" firstItem="q00224" firstAttribute="trailing" secondItem="q00213" secondAttribute="trailing" />
+                                    </constraints>
+                                    <subviews>
+                                      <stackView id="q00215" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
+                                        <subviews>
+                                          <imageView id="q00219" translatesAutoresizingMaskIntoConstraints="NO" image="pilates" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                                            <constraints>
+                                              <constraint id="q00220" firstAttribute="height" constant="139" />
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="8" />
+                                              </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                          </imageView>
+                                          <label id="q00221" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
+                                            <color key="textColor" red="0.4666666666666667" green="0.4666666666666667" blue="0.4666666666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                          <label id="q00222" translatesAutoresizingMaskIntoConstraints="NO" text="Pilates" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                          <label id="q00223" translatesAutoresizingMaskIntoConstraints="NO" text="13:00" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                        </subviews>
+                                      </stackView>
+                                      <button id="q00224" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="0">
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <state key="normal" title="">
+                                          <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <connections>
+                                          <action id="q00225" selector="pickClass:" destination="Discover" eventType="touchUpInside" />
+                                        </connections>
+                                        <accessibility key="accessibilityConfiguration" identifier="discover.pilates" label="Pilates 13:00" />
+                                      </button>
+                                    </subviews>
+                                  </view>
+                                  <view id="q00230" translatesAutoresizingMaskIntoConstraints="NO">
+                                    <constraints>
+                                      <constraint id="q00231" firstAttribute="width" constant="145" />
+                                      <constraint id="q00233" firstItem="q00232" firstAttribute="top" secondItem="q00230" secondAttribute="top" />
+                                      <constraint id="q00234" firstItem="q00232" firstAttribute="leading" secondItem="q00230" secondAttribute="leading" />
+                                      <constraint id="q00235" firstItem="q00232" firstAttribute="trailing" secondItem="q00230" secondAttribute="trailing" />
+                                      <constraint id="q00243" firstItem="q00241" firstAttribute="top" secondItem="q00230" secondAttribute="top" />
+                                      <constraint id="q00244" firstItem="q00241" firstAttribute="leading" secondItem="q00230" secondAttribute="leading" />
+                                      <constraint id="q00245" firstItem="q00241" firstAttribute="bottom" secondItem="q00230" secondAttribute="bottom" />
+                                      <constraint id="q00246" firstItem="q00241" firstAttribute="trailing" secondItem="q00230" secondAttribute="trailing" />
+                                    </constraints>
+                                    <subviews>
+                                      <stackView id="q00232" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
+                                        <subviews>
+                                          <imageView id="q00236" translatesAutoresizingMaskIntoConstraints="NO" image="stretching" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                                            <constraints>
+                                              <constraint id="q00237" firstAttribute="height" constant="139" />
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="8" />
+                                              </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                          </imageView>
+                                          <label id="q00238" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
+                                            <color key="textColor" red="0.4666666666666667" green="0.4666666666666667" blue="0.4666666666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                          <label id="q00239" translatesAutoresizingMaskIntoConstraints="NO" text="Stretching" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                          <label id="q00240" translatesAutoresizingMaskIntoConstraints="NO" text="15:15" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                        </subviews>
+                                      </stackView>
+                                      <button id="q00241" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="1">
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <state key="normal" title="">
+                                          <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <connections>
+                                          <action id="q00242" selector="pickClass:" destination="Discover" eventType="touchUpInside" />
+                                        </connections>
+                                        <accessibility key="accessibilityConfiguration" identifier="discover.stretching" label="Stretching 15:15" />
+                                      </button>
+                                    </subviews>
+                                  </view>
+                                  <view id="q00247" translatesAutoresizingMaskIntoConstraints="NO">
+                                    <constraints>
+                                      <constraint id="q00248" firstAttribute="width" constant="145" />
+                                      <constraint id="q00250" firstItem="q00249" firstAttribute="top" secondItem="q00247" secondAttribute="top" />
+                                      <constraint id="q00251" firstItem="q00249" firstAttribute="leading" secondItem="q00247" secondAttribute="leading" />
+                                      <constraint id="q00252" firstItem="q00249" firstAttribute="trailing" secondItem="q00247" secondAttribute="trailing" />
+                                      <constraint id="q00260" firstItem="q00258" firstAttribute="top" secondItem="q00247" secondAttribute="top" />
+                                      <constraint id="q00261" firstItem="q00258" firstAttribute="leading" secondItem="q00247" secondAttribute="leading" />
+                                      <constraint id="q00262" firstItem="q00258" firstAttribute="bottom" secondItem="q00247" secondAttribute="bottom" />
+                                      <constraint id="q00263" firstItem="q00258" firstAttribute="trailing" secondItem="q00247" secondAttribute="trailing" />
+                                    </constraints>
+                                    <subviews>
+                                      <stackView id="q00249" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
+                                        <subviews>
+                                          <imageView id="q00253" translatesAutoresizingMaskIntoConstraints="NO" image="yoga" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                                            <constraints>
+                                              <constraint id="q00254" firstAttribute="height" constant="139" />
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="8" />
+                                              </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                          </imageView>
+                                          <label id="q00255" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
+                                            <color key="textColor" red="0.4666666666666667" green="0.4666666666666667" blue="0.4666666666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                          <label id="q00256" translatesAutoresizingMaskIntoConstraints="NO" text="Yoga mat" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                          <label id="q00257" translatesAutoresizingMaskIntoConstraints="NO" text="18:00" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                          </label>
+                                        </subviews>
+                                      </stackView>
+                                      <button id="q00258" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" tag="2">
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <state key="normal" title="">
+                                          <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <connections>
+                                          <action id="q00259" selector="pickClass:" destination="Discover" eventType="touchUpInside" />
+                                        </connections>
+                                        <accessibility key="accessibilityConfiguration" identifier="discover.yoga" label="Yoga mat 18:00" />
+                                      </button>
+                                    </subviews>
+                                  </view>
+                                </subviews>
+                              </stackView>
+                            </subviews>
+                          </scrollView>
+                        </subviews>
+                      </stackView>
+                    </subviews>
+                    <constraints>
+                      <constraint id="q00094" firstItem="q00093" firstAttribute="top" secondItem="q00087" secondAttribute="top" constant="9" />
+                      <constraint id="q00095" firstItem="q00093" firstAttribute="leading" secondItem="q00087" secondAttribute="leading" constant="16" />
+                      <constraint id="q00096" firstItem="q00093" firstAttribute="bottom" secondItem="q00087" secondAttribute="bottom" constant="-18" />
+                      <constraint id="q00097" firstItem="q00093" firstAttribute="trailing" secondItem="q00087" secondAttribute="trailing" constant="-16" />
+                    </constraints>
+                  </view>
+                </subviews>
+                <constraints>
+                  <constraint id="q00088" firstItem="q00087" firstAttribute="top" secondItem="q00082" secondAttribute="top" />
+                  <constraint id="q00089" firstItem="q00087" firstAttribute="leading" secondItem="q00082" secondAttribute="leading" />
+                  <constraint id="q00090" firstItem="q00087" firstAttribute="bottom" secondItem="q00082" secondAttribute="bottom" />
+                  <constraint id="q00091" firstItem="q00087" firstAttribute="trailing" secondItem="q00082" secondAttribute="trailing" />
+                  <constraint id="q00092" firstItem="q00087" firstAttribute="width" secondItem="q00082" secondAttribute="width" />
+                </constraints>
+              </scrollView>
+            </subviews>
+            <constraints>
+              <constraint id="q00083" firstItem="q00082" firstAttribute="top" secondItem="q00081" secondAttribute="top" />
+              <constraint id="q00084" firstItem="q00082" firstAttribute="leading" secondItem="q00081" secondAttribute="leading" />
+              <constraint id="q00085" firstItem="q00082" firstAttribute="bottom" secondItem="q00081" secondAttribute="bottom" />
+              <constraint id="q00086" firstItem="q00082" firstAttribute="trailing" secondItem="q00081" secondAttribute="trailing" />
+            </constraints>
+          </view>
+        </viewController>
+        <placeholder id="q00079" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="1700" y="980" />
+    </scene>
+    <scene sceneID="q00264">
+      <objects>
+        <viewController id="Profile" storyboardIdentifier="Profile" customClass="ProfileViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+          <view id="q00266" key="view" contentMode="scaleToFill">
+            <rect key="frame" x="0" y="0" width="393" height="852" />
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+            <viewLayoutGuide id="q00267" key="safeArea" />
+            <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+            <subviews>
+              <scrollView id="q00269" translatesAutoresizingMaskIntoConstraints="NO" showsVerticalScrollIndicator="NO" keyboardDismissMode="onDrag">
+                <subviews>
+                  <view id="q00274" translatesAutoresizingMaskIntoConstraints="NO">
+                    <subviews>
+                      <stackView id="q00280" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="14">
+                        <subviews>
+                          <imageView id="q00285" translatesAutoresizingMaskIntoConstraints="NO" image="logo" contentMode="scaleAspectFit" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                            <constraints>
+                              <constraint id="q00286" firstAttribute="height" constant="126" />
+                            </constraints>
+                          </imageView>
+                          <label id="q00287" translatesAutoresizingMaskIntoConstraints="NO" text="Studio member" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13" />
+                            <color key="textColor" red="0.4392156862745098" green="0.4392156862745098" blue="0.4392156862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00288" translatesAutoresizingMaskIntoConstraints="NO" text="Member" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="23" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <view id="q00290" translatesAutoresizingMaskIntoConstraints="NO">
+                            <constraints>
+                              <constraint id="q00291" firstAttribute="height" constant="12" />
+                            </constraints>
+                          </view>
+                          <button id="q00292" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                            <constraints>
+                              <constraint id="q00293" firstAttribute="height" constant="50" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                            <state key="normal" title="  Booking history" image="calendar" catalog="system">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <color key="tintColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="15" />
+                            <color key="backgroundColor" red="0.9450980392156862" green="0.9450980392156862" blue="0.9450980392156862" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="8" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                              <action id="q00294" selector="history:" destination="Profile" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="profile.history" />
+                          </button>
+                          <button id="q00295" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                            <constraints>
+                              <constraint id="q00296" firstAttribute="height" constant="50" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                            <state key="normal" title="  Favorite exercises" image="heart" catalog="system">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <color key="tintColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="15" />
+                            <color key="backgroundColor" red="0.9450980392156862" green="0.9450980392156862" blue="0.9450980392156862" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="8" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                              <action id="q00297" selector="favorites:" destination="Profile" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="profile.favorites" />
+                          </button>
+                          <button id="q00298" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                            <constraints>
+                              <constraint id="q00299" firstAttribute="height" constant="50" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                            <state key="normal" title="  Studio chat" image="bubble.left" catalog="system">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <color key="tintColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <preferredSymbolConfiguration key="preferredSymbolConfiguration" configurationType="pointSize" pointSize="15" />
+                            <color key="backgroundColor" red="0.9450980392156862" green="0.9450980392156862" blue="0.9450980392156862" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="8" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                              <action id="q00300" selector="chat:" destination="Profile" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="profile.chat" />
+                          </button>
+                          <button id="q00301" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
+                            <constraints>
+                              <constraint id="q00302" firstAttribute="height" constant="44" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                            <state key="normal" title="Sign out">
+                              <color key="titleColor" red="0.0784313725490196" green="0.0784313725490196" blue="0.0784313725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <connections>
+                              <action id="q00303" selector="signOut:" destination="Profile" eventType="touchUpInside" />
+                            </connections>
+                            <accessibility key="accessibilityConfiguration" identifier="profile.signOut" />
+                          </button>
+                        </subviews>
+                      </stackView>
+                    </subviews>
+                    <constraints>
+                      <constraint id="q00281" firstItem="q00280" firstAttribute="top" secondItem="q00274" secondAttribute="top" constant="26" />
+                      <constraint id="q00282" firstItem="q00280" firstAttribute="leading" secondItem="q00274" secondAttribute="leading" constant="22" />
+                      <constraint id="q00283" firstItem="q00280" firstAttribute="bottom" secondItem="q00274" secondAttribute="bottom" constant="-24" />
+                      <constraint id="q00284" firstItem="q00280" firstAttribute="trailing" secondItem="q00274" secondAttribute="trailing" constant="-22" />
+                    </constraints>
+                  </view>
+                </subviews>
+                <constraints>
+                  <constraint id="q00275" firstItem="q00274" firstAttribute="top" secondItem="q00269" secondAttribute="top" />
+                  <constraint id="q00276" firstItem="q00274" firstAttribute="leading" secondItem="q00269" secondAttribute="leading" />
+                  <constraint id="q00277" firstItem="q00274" firstAttribute="bottom" secondItem="q00269" secondAttribute="bottom" />
+                  <constraint id="q00278" firstItem="q00274" firstAttribute="trailing" secondItem="q00269" secondAttribute="trailing" />
+                  <constraint id="q00279" firstItem="q00274" firstAttribute="width" secondItem="q00269" secondAttribute="width" />
+                </constraints>
+              </scrollView>
+            </subviews>
+            <constraints>
+              <constraint id="q00270" firstItem="q00269" firstAttribute="top" secondItem="q00267" secondAttribute="top" />
+              <constraint id="q00271" firstItem="q00269" firstAttribute="leading" secondItem="q00267" secondAttribute="leading" />
+              <constraint id="q00272" firstItem="q00269" firstAttribute="bottom" secondItem="q00267" secondAttribute="bottom" />
+              <constraint id="q00273" firstItem="q00269" firstAttribute="trailing" secondItem="q00267" secondAttribute="trailing" />
+            </constraints>
+          </view>
+          <navigationItem id="q00268" key="navigationItem" title="Profile" />
+          <connections>
+            <outlet id="q00289" property="memberLabel" destination="q00288" />
+          </connections>
+        </viewController>
+        <placeholder id="q00265" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="2550" y="980" />
+    </scene>
+    <scene sceneID="q00304">
+      <objects>
+        <viewController id="Instructors" storyboardIdentifier="Instructors" customClass="InstructorsViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+          <view id="q00306" key="view" contentMode="scaleToFill">
+            <rect key="frame" x="0" y="0" width="393" height="852" />
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+            <viewLayoutGuide id="q00307" key="safeArea" />
+            <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+            <subviews>
+              <scrollView id="q00309" translatesAutoresizingMaskIntoConstraints="NO" showsVerticalScrollIndicator="NO" keyboardDismissMode="onDrag">
+                <subviews>
+                  <view id="q00314" translatesAutoresizingMaskIntoConstraints="NO">
+                    <subviews>
+                      <stackView id="q00320" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="16">
+                        <subviews>
+                          <segmentedControl id="q00325" translatesAutoresizingMaskIntoConstraints="NO" selectedSegmentIndex="0">
+                            <segments>
+                              <segment title="Marina" />
+                              <segment title="Darina" />
+                              <segment title="Aya" />
+                              <segment title="Zarina" />
+                            </segments>
+                            <connections>
+                              <action id="q00326" selector="selectPerson:" destination="Instructors" eventType="valueChanged" />
+                            </connections>
+                          </segmentedControl>
+                          <imageView id="q00328" translatesAutoresizingMaskIntoConstraints="NO" image="marina" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                            <constraints>
+                              <constraint id="q00329" firstAttribute="height" constant="295" />
+                            </constraints>
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="10" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                          </imageView>
+                          <label id="q00331" translatesAutoresizingMaskIntoConstraints="NO" text="Marina" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="bold" pointSize="28" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00333" translatesAutoresizingMaskIntoConstraints="NO" text="Studio Pilates" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="17" />
+                            <color key="textColor" red="0.3333333333333333" green="0.3333333333333333" blue="0.3333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <button id="q00335" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" clipsSubviews="YES">
+                            <constraints>
+                              <constraint id="q00336" firstAttribute="height" constant="44" />
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15" />
+                            <state key="normal" title="View classes">
+                              <color key="titleColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            </state>
+                            <color key="backgroundColor" red="0.03137254901960784" green="0.03137254901960784" blue="0.03137254901960784" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="8" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                              <action id="q00337" selector="viewSchedule:" destination="Instructors" eventType="touchUpInside" />
+                            </connections>
+                          </button>
+                        </subviews>
+                      </stackView>
+                    </subviews>
+                    <constraints>
+                      <constraint id="q00321" firstItem="q00320" firstAttribute="top" secondItem="q00314" secondAttribute="top" constant="20" />
+                      <constraint id="q00322" firstItem="q00320" firstAttribute="leading" secondItem="q00314" secondAttribute="leading" constant="18" />
+                      <constraint id="q00323" firstItem="q00320" firstAttribute="bottom" secondItem="q00314" secondAttribute="bottom" constant="-24" />
+                      <constraint id="q00324" firstItem="q00320" firstAttribute="trailing" secondItem="q00314" secondAttribute="trailing" constant="-18" />
+                    </constraints>
+                  </view>
+                </subviews>
+                <constraints>
+                  <constraint id="q00315" firstItem="q00314" firstAttribute="top" secondItem="q00309" secondAttribute="top" />
+                  <constraint id="q00316" firstItem="q00314" firstAttribute="leading" secondItem="q00309" secondAttribute="leading" />
+                  <constraint id="q00317" firstItem="q00314" firstAttribute="bottom" secondItem="q00309" secondAttribute="bottom" />
+                  <constraint id="q00318" firstItem="q00314" firstAttribute="trailing" secondItem="q00309" secondAttribute="trailing" />
+                  <constraint id="q00319" firstItem="q00314" firstAttribute="width" secondItem="q00309" secondAttribute="width" />
+                </constraints>
+              </scrollView>
+            </subviews>
+            <constraints>
+              <constraint id="q00310" firstItem="q00309" firstAttribute="top" secondItem="q00307" secondAttribute="top" />
+              <constraint id="q00311" firstItem="q00309" firstAttribute="leading" secondItem="q00307" secondAttribute="leading" />
+              <constraint id="q00312" firstItem="q00309" firstAttribute="bottom" secondItem="q00307" secondAttribute="bottom" />
+              <constraint id="q00313" firstItem="q00309" firstAttribute="trailing" secondItem="q00307" secondAttribute="trailing" />
+            </constraints>
+          </view>
+          <navigationItem id="q00308" key="navigationItem" title="Instructors" />
+          <connections>
+            <outlet id="q00327" property="selector" destination="q00325" />
+            <outlet id="q00330" property="portrait" destination="q00328" />
+            <outlet id="q00332" property="nameLabel" destination="q00331" />
+            <outlet id="q00334" property="specialtyLabel" destination="q00333" />
+          </connections>
+        </viewController>
+        <placeholder id="q00305" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="0" y="1960" />
+    </scene>
+    <scene sceneID="q00338">
+      <objects>
+        <viewController id="Nutrition" storyboardIdentifier="Nutrition" sceneMemberID="viewController">
+          <view id="q00340" key="view" contentMode="scaleToFill">
+            <rect key="frame" x="0" y="0" width="393" height="852" />
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+            <viewLayoutGuide id="q00341" key="safeArea" />
+            <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+            <subviews>
+              <scrollView id="q00343" translatesAutoresizingMaskIntoConstraints="NO" showsVerticalScrollIndicator="NO" keyboardDismissMode="onDrag">
+                <subviews>
+                  <view id="q00348" translatesAutoresizingMaskIntoConstraints="NO">
+                    <subviews>
+                      <stackView id="q00354" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="14">
+                        <subviews>
+                          <imageView id="q00359" translatesAutoresizingMaskIntoConstraints="NO" image="nutrition" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249">
+                            <constraints>
+                              <constraint id="q00360" firstAttribute="height" constant="196" />
+                            </constraints>
+                            <userDefinedRuntimeAttributes>
+                              <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="10" />
+                              </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                          </imageView>
+                          <label id="q00361" translatesAutoresizingMaskIntoConstraints="NO" text="From the studio kitchen" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
+                            <color key="textColor" red="0.396078431372549" green="0.396078431372549" blue="0.396078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00362" translatesAutoresizingMaskIntoConstraints="NO" text="Pear &amp; yogurt bowl" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="bold" pointSize="27" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00363" translatesAutoresizingMaskIntoConstraints="NO" text="A quick snack inspired by our pear banner. Makes one bowl." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00364" translatesAutoresizingMaskIntoConstraints="NO" text="Ingredients" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="19" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00365" translatesAutoresizingMaskIntoConstraints="NO" text="1 ripe pear&#10;½ cup plain yogurt or a plant-based alternative&#10;2 tablespoons rolled oats&#10;A pinch of cinnamon" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00366" translatesAutoresizingMaskIntoConstraints="NO" text="Preparation" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="19" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                          <label id="q00367" translatesAutoresizingMaskIntoConstraints="NO" text="Dice the pear. Spoon the yogurt into a bowl, add the fruit and oats, and finish with cinnamon." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                            <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                          </label>
+                        </subviews>
+                      </stackView>
+                    </subviews>
+                    <constraints>
+                      <constraint id="q00355" firstItem="q00354" firstAttribute="top" secondItem="q00348" secondAttribute="top" constant="12" />
+                      <constraint id="q00356" firstItem="q00354" firstAttribute="leading" secondItem="q00348" secondAttribute="leading" constant="18" />
+                      <constraint id="q00357" firstItem="q00354" firstAttribute="bottom" secondItem="q00348" secondAttribute="bottom" constant="-24" />
+                      <constraint id="q00358" firstItem="q00354" firstAttribute="trailing" secondItem="q00348" secondAttribute="trailing" constant="-18" />
+                    </constraints>
+                  </view>
+                </subviews>
+                <constraints>
+                  <constraint id="q00349" firstItem="q00348" firstAttribute="top" secondItem="q00343" secondAttribute="top" />
+                  <constraint id="q00350" firstItem="q00348" firstAttribute="leading" secondItem="q00343" secondAttribute="leading" />
+                  <constraint id="q00351" firstItem="q00348" firstAttribute="bottom" secondItem="q00343" secondAttribute="bottom" />
+                  <constraint id="q00352" firstItem="q00348" firstAttribute="trailing" secondItem="q00343" secondAttribute="trailing" />
+                  <constraint id="q00353" firstItem="q00348" firstAttribute="width" secondItem="q00343" secondAttribute="width" />
+                </constraints>
+              </scrollView>
+            </subviews>
+            <constraints>
+              <constraint id="q00344" firstItem="q00343" firstAttribute="top" secondItem="q00341" secondAttribute="top" />
+              <constraint id="q00345" firstItem="q00343" firstAttribute="leading" secondItem="q00341" secondAttribute="leading" />
+              <constraint id="q00346" firstItem="q00343" firstAttribute="bottom" secondItem="q00341" secondAttribute="bottom" />
+              <constraint id="q00347" firstItem="q00343" firstAttribute="trailing" secondItem="q00341" secondAttribute="trailing" />
+            </constraints>
+          </view>
+          <navigationItem id="q00342" key="navigationItem" title="Nutrition" />
+        </viewController>
+        <placeholder id="q00339" placeholderIdentifier="IBFirstResponder" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="850" y="1960" />
+    </scene>
+  </scenes>
+  <resources>
+    <image name="aya" width="128" height="128" />
+    <image name="darina" width="128" height="128" />
+    <image name="logo" width="128" height="128" />
+    <image name="marina" width="128" height="128" />
+    <image name="nutrition" width="128" height="128" />
+    <image name="pilates" width="128" height="128" />
+    <image name="stretching" width="128" height="128" />
+    <image name="yoga" width="128" height="128" />
+    <image name="zarina" width="128" height="128" />
+    <image name="bell" catalog="system" width="128" height="128" />
+    <image name="bubble.left" catalog="system" width="128" height="128" />
+    <image name="calendar" catalog="system" width="128" height="128" />
+    <image name="clock" catalog="system" width="128" height="128" />
+    <image name="heart" catalog="system" width="128" height="128" />
+    <image name="magnifyingglass" catalog="system" width="128" height="128" />
+    <image name="person" catalog="system" width="128" height="128" />
+    <image name="person.2" catalog="system" width="128" height="128" />
+    <image name="safari" catalog="system" width="128" height="128" />
+  </resources>
+</document>

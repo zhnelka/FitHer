@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="lib-vc">
+    <device id="retina6_12" orientation="portrait" appearance="light" />
+    <dependencies>
+        <deployment identifier="iOS" />
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23504" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+    </dependencies>
+    <scenes>
+        <scene sceneID="lib-scene">
+            <objects>
+                <viewController id="lib-vc" storyboardIdentifier="Library" customClass="LibraryViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" id="lib-view">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <stackView id="lib-panel" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="7">
+                                <rect key="frame" x="16" y="103" width="361" height="124" />
+                                <subviews>
+                                    <searchBar id="lib-search" translatesAutoresizingMaskIntoConstraints="NO" searchBarStyle="minimal" placeholder="Search exercises">
+                                        <rect key="frame" x="0" y="0" width="361" height="55" />
+                                        <connections>
+                                            <outlet property="delegate" destination="lib-vc" id="lib-search-o0" />
+                                        </connections>
+                                    </searchBar>
+                                    <activityIndicatorView id="lib-spin" translatesAutoresizingMaskIntoConstraints="NO" style="medium" hidesWhenStopped="YES" hidden="YES">
+                                        <rect key="frame" x="0" y="62" width="361" height="20" />
+                                    </activityIndicatorView>
+                                    <label id="lib-status" translatesAutoresizingMaskIntoConstraints="NO" text="Loading exercises…" numberOfLines="0" lineBreakMode="wordWrap">
+                                        <rect key="frame" x="0" y="89" width="361" height="22" />
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                        <color key="textColor" white="0.28" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                    </label>
+                                    <stackView id="lib-actions" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="8" distribution="fillEqually">
+                                        <rect key="frame" x="0" y="118" width="361" height="44" />
+                                        <subviews>
+                                            <button id="lib-retry" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                                <rect key="frame" x="0" y="0" width="176" height="44" />
+                                                <color key="backgroundColor" white="0.94" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                <state key="normal" title="Retry">
+                                                    <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                </state>
+                                                <connections>
+                                                    <action selector="retry:" destination="lib-vc" id="lib-retry-a0" eventType="touchUpInside" />
+                                                </connections>
+                                            </button>
+                                            <button id="lib-off" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                                <rect key="frame" x="185" y="0" width="176" height="44" />
+                                                <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                <state key="normal" title="Use offline">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                </state>
+                                                <connections>
+                                                    <action selector="showOffline" destination="lib-vc" id="lib-off-a0" eventType="touchUpInside" />
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" id="lib-actions-c0" constant="44" />
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <tableView id="lib-table" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="singleLine" rowHeight="84" estimatedRowHeight="84">
+                                <rect key="frame" x="0" y="240" width="393" height="576" />
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <prototypes>
+                                    <tableViewCell id="lib-cell" customClass="ExerciseCell" customModule="FitHer" customModuleProvider="target" reuseIdentifier="ExerciseCell" selectionStyle="default" accessoryType="disclosureIndicator" rowHeight="84">
+                                        <rect key="frame" x="0" y="0" width="393" height="84" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" id="lib-cell-content" tableViewCell="lib-cell" contentMode="center">
+                                            <rect key="frame" x="0" y="0" width="360" height="84" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <imageView id="lib-pic" translatesAutoresizingMaskIntoConstraints="NO" userInteractionEnabled="NO" clipsSubviews="YES" contentMode="scaleAspectFill">
+                                                    <rect key="frame" x="16" y="10" width="64" height="64" />
+                                                    <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <color key="tintColor" white="0.68" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" id="lib-pic-c0" constant="64" />
+                                                        <constraint firstAttribute="width" id="lib-pic-c1" constant="64" />
+                                                    </constraints>
+                                                </imageView>
+                                                <stackView id="lib-summary" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="4">
+                                                    <rect key="frame" x="94" y="17" width="253" height="50" />
+                                                    <subviews>
+                                                        <label id="lib-name" translatesAutoresizingMaskIntoConstraints="NO" text="Exercise name" numberOfLines="2" lineBreakMode="tailTruncation">
+                                                            <rect key="frame" x="0" y="0" width="253" height="20" />
+                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                            <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        </label>
+                                                        <label id="lib-meta" translatesAutoresizingMaskIntoConstraints="NO" text="Beginner · Shoulders" numberOfLines="1" lineBreakMode="wordWrap">
+                                                            <rect key="frame" x="0" y="24" width="253" height="20" />
+                                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
+                                                            <color key="textColor" white="0.35" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="leading" id="lib-cell-content-c0" firstItem="lib-pic" secondItem="lib-cell-content" secondAttribute="leading" constant="16" />
+                                                <constraint firstAttribute="centerY" id="lib-cell-content-c1" firstItem="lib-pic" secondItem="lib-cell-content" secondAttribute="centerY" />
+                                                <constraint firstAttribute="leading" id="lib-cell-content-c2" firstItem="lib-summary" secondItem="lib-pic" secondAttribute="trailing" constant="14" />
+                                                <constraint firstAttribute="trailing" id="lib-cell-content-c3" firstItem="lib-cell-content" secondItem="lib-summary" secondAttribute="trailing" constant="8" />
+                                                <constraint firstAttribute="centerY" id="lib-cell-content-c4" firstItem="lib-summary" secondItem="lib-cell-content" secondAttribute="centerY" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="photoView" destination="lib-pic" id="lib-cell-o0" />
+                                            <outlet property="nameLabel" destination="lib-name" id="lib-cell-o1" />
+                                            <outlet property="levelLabel" destination="lib-meta" id="lib-cell-o2" />
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="lib-vc" id="lib-table-o0" />
+                                    <outlet property="delegate" destination="lib-vc" id="lib-table-o1" />
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="lib-safe" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="leading" id="lib-view-c0" firstItem="lib-panel" secondItem="lib-safe" secondAttribute="leading" constant="16" />
+                            <constraint firstAttribute="trailing" id="lib-view-c1" firstItem="lib-safe" secondItem="lib-panel" secondAttribute="trailing" constant="16" />
+                            <constraint firstAttribute="top" id="lib-view-c2" firstItem="lib-panel" secondItem="lib-safe" secondAttribute="top" />
+                            <constraint firstAttribute="leading" id="lib-view-c3" firstItem="lib-table" secondItem="lib-safe" secondAttribute="leading" />
+                            <constraint firstAttribute="trailing" id="lib-view-c4" firstItem="lib-safe" secondItem="lib-table" secondAttribute="trailing" />
+                            <constraint firstAttribute="top" id="lib-view-c5" firstItem="lib-table" secondItem="lib-panel" secondAttribute="bottom" constant="8" />
+                            <constraint firstAttribute="bottom" id="lib-view-c6" firstItem="lib-table" secondItem="lib-safe" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Exercise library" id="lib-nav">
+                        <barButtonItem key="rightBarButtonItem" title="Filter" id="lib-filter">
+                            <connections>
+                                <action selector="openFilter:" destination="lib-vc" id="lib-filter-a0" />
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="searchBar" destination="lib-search" id="lib-vc-o0" />
+                        <outlet property="statusLabel" destination="lib-status" id="lib-vc-o1" />
+                        <outlet property="spinner" destination="lib-spin" id="lib-vc-o2" />
+                        <outlet property="retryButton" destination="lib-retry" id="lib-vc-o3" />
+                        <outlet property="offlineButton" destination="lib-off" id="lib-vc-o4" />
+                        <outlet property="actionRow" destination="lib-actions" id="lib-vc-o5" />
+                        <outlet property="tableView" destination="lib-table" id="lib-vc-o6" />
+                        <outlet property="filterButton" destination="lib-filter" id="lib-vc-o7" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lib-responder" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="0" y="0" />
+        </scene>
+        <scene sceneID="detail-scene">
+            <objects>
+                <viewController id="detail-vc" storyboardIdentifier="LibraryDetail" customClass="LibraryDetailViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" id="detail-view">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <scrollView id="detail-scroll" translatesAutoresizingMaskIntoConstraints="NO" alwaysBounceVertical="YES" clipsSubviews="YES">
+                                <rect key="frame" x="0" y="103" width="393" height="648" />
+                                <subviews>
+                                    <stackView id="detail-body" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="12">
+                                        <rect key="frame" x="20" y="12" width="353" height="620" />
+                                        <subviews>
+                                            <imageView id="detail-photo" translatesAutoresizingMaskIntoConstraints="NO" userInteractionEnabled="NO" clipsSubviews="YES" contentMode="scaleAspectFill">
+                                                <rect key="frame" x="0" y="0" width="353" height="200" />
+                                                <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <color key="tintColor" white="0.68" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="detail-photo-c0" constant="200" />
+                                                </constraints>
+                                            </imageView>
+                                            <label id="detail-name" translatesAutoresizingMaskIntoConstraints="NO" text="Exercise name" numberOfLines="0" lineBreakMode="wordWrap">
+                                                <rect key="frame" x="0" y="212" width="353" height="35" />
+                                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="28" />
+                                                <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                            <label id="detail-meta" translatesAutoresizingMaskIntoConstraints="NO" text="Level · Category · Equipment" numberOfLines="0" lineBreakMode="wordWrap">
+                                                <rect key="frame" x="0" y="259" width="353" height="21" />
+                                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
+                                                <color key="textColor" white="0.35" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                            <label id="detail-muscles-title" translatesAutoresizingMaskIntoConstraints="NO" text="Muscles" numberOfLines="0" lineBreakMode="wordWrap">
+                                                <rect key="frame" x="0" y="292" width="353" height="23" />
+                                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="18" />
+                                                <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                            <label id="detail-muscles" translatesAutoresizingMaskIntoConstraints="NO" text="Core" numberOfLines="0" lineBreakMode="wordWrap">
+                                                <rect key="frame" x="0" y="327" width="353" height="22" />
+                                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                                                <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                            <label id="detail-steps-title" translatesAutoresizingMaskIntoConstraints="NO" text="How to do it" numberOfLines="0" lineBreakMode="wordWrap">
+                                                <rect key="frame" x="0" y="361" width="353" height="23" />
+                                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="18" />
+                                                <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                            <label id="detail-steps" translatesAutoresizingMaskIntoConstraints="NO" text="Instructions" numberOfLines="0" lineBreakMode="wordWrap">
+                                                <rect key="frame" x="0" y="396" width="353" height="175" />
+                                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                                                <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <viewLayoutGuide key="contentLayoutGuide" id="detail-content" />
+                                <viewLayoutGuide key="frameLayoutGuide" id="detail-frame" />
+                                <constraints>
+                                    <constraint firstAttribute="leading" id="detail-scroll-c0" firstItem="detail-body" secondItem="detail-content" secondAttribute="leading" constant="20" />
+                                    <constraint firstAttribute="trailing" id="detail-scroll-c1" firstItem="detail-content" secondItem="detail-body" secondAttribute="trailing" constant="20" />
+                                    <constraint firstAttribute="top" id="detail-scroll-c2" firstItem="detail-body" secondItem="detail-content" secondAttribute="top" constant="12" />
+                                    <constraint firstAttribute="bottom" id="detail-scroll-c3" firstItem="detail-content" secondItem="detail-body" secondAttribute="bottom" constant="20" />
+                                    <constraint firstAttribute="width" id="detail-scroll-c4" firstItem="detail-frame" secondItem="detail-body" secondAttribute="width" constant="40" />
+                                </constraints>
+                            </scrollView>
+                            <button id="detail-fav" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                <rect key="frame" x="20" y="760" width="353" height="50" />
+                                <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                <state key="normal" title="Save to favorites">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                </state>
+                                <constraints>
+                                    <constraint firstAttribute="height" id="detail-fav-c0" constant="50" />
+                                </constraints>
+                                <connections>
+                                    <action selector="toggleFavorite:" destination="detail-vc" id="detail-fav-a0" eventType="touchUpInside" />
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="detail-safe" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="leading" id="detail-view-c0" firstItem="detail-scroll" secondItem="detail-safe" secondAttribute="leading" />
+                            <constraint firstAttribute="trailing" id="detail-view-c1" firstItem="detail-safe" secondItem="detail-scroll" secondAttribute="trailing" />
+                            <constraint firstAttribute="top" id="detail-view-c2" firstItem="detail-scroll" secondItem="detail-safe" secondAttribute="top" />
+                            <constraint firstAttribute="top" id="detail-view-c3" firstItem="detail-fav" secondItem="detail-scroll" secondAttribute="bottom" constant="8" />
+                            <constraint firstAttribute="leading" id="detail-view-c4" firstItem="detail-fav" secondItem="detail-safe" secondAttribute="leading" constant="20" />
+                            <constraint firstAttribute="trailing" id="detail-view-c5" firstItem="detail-safe" secondItem="detail-fav" secondAttribute="trailing" constant="20" />
+                            <constraint firstAttribute="bottom" id="detail-view-c6" firstItem="detail-safe" secondItem="detail-fav" secondAttribute="bottom" constant="10" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Exercise" id="detail-nav" />
+                    <connections>
+                        <outlet property="photoView" destination="detail-photo" id="detail-vc-o0" />
+                        <outlet property="nameLabel" destination="detail-name" id="detail-vc-o1" />
+                        <outlet property="metadataLabel" destination="detail-meta" id="detail-vc-o2" />
+                        <outlet property="musclesLabel" destination="detail-muscles" id="detail-vc-o3" />
+                        <outlet property="instructionsLabel" destination="detail-steps" id="detail-vc-o4" />
+                        <outlet property="favoriteButton" destination="detail-fav" id="detail-vc-o5" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="detail-responder" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="850" y="0" />
+        </scene>
+        <scene sceneID="filter-scene">
+            <objects>
+                <viewController id="filter-vc" storyboardIdentifier="LibraryFilter" customClass="LibraryFilterViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" id="filter-view">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <scrollView id="filter-scroll" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES" alwaysBounceVertical="NO">
+                                <rect key="frame" x="0" y="0" width="393" height="330" />
+                                <subviews>
+                                    <stackView id="filter-body" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
+                                        <rect key="frame" x="20" y="40" width="353" height="300" />
+                                        <subviews>
+                                            <label id="filter-title" translatesAutoresizingMaskIntoConstraints="NO" text="Difficulty level" numberOfLines="0" lineBreakMode="wordWrap">
+                                                <rect key="frame" x="0" y="0" width="353" height="33" />
+                                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="24" />
+                                                <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                            <button id="filter-option0" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                                <rect key="frame" x="0" y="43" width="353" height="42" />
+                                                <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                <state key="normal" title="Any level">
+                                                    <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="filter-option0-c0" constant="42" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="chooseLevel:" destination="filter-vc" id="filter-option0-a0" eventType="touchUpInside" />
+                                                </connections>
+                                            </button>
+                                            <button id="filter-option1" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill" tag="1">
+                                                <rect key="frame" x="0" y="95" width="353" height="42" />
+                                                <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                <state key="normal" title="Beginner">
+                                                    <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="filter-option1-c0" constant="42" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="chooseLevel:" destination="filter-vc" id="filter-option1-a0" eventType="touchUpInside" />
+                                                </connections>
+                                            </button>
+                                            <button id="filter-option2" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill" tag="2">
+                                                <rect key="frame" x="0" y="147" width="353" height="42" />
+                                                <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                <state key="normal" title="Intermediate">
+                                                    <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="filter-option2-c0" constant="42" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="chooseLevel:" destination="filter-vc" id="filter-option2-a0" eventType="touchUpInside" />
+                                                </connections>
+                                            </button>
+                                            <button id="filter-option3" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill" tag="3">
+                                                <rect key="frame" x="0" y="199" width="353" height="42" />
+                                                <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                <state key="normal" title="Expert">
+                                                    <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="filter-option3-c0" constant="42" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="chooseLevel:" destination="filter-vc" id="filter-option3-a0" eventType="touchUpInside" />
+                                                </connections>
+                                            </button>
+                                            <button id="filter-apply" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                                <rect key="frame" x="0" y="251" width="353" height="48" />
+                                                <color key="backgroundColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                <state key="normal" title="Apply filter">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="filter-apply-c0" constant="48" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="apply:" destination="filter-vc" id="filter-apply-a0" eventType="touchUpInside" />
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <viewLayoutGuide key="contentLayoutGuide" id="filter-content" />
+                                <viewLayoutGuide key="frameLayoutGuide" id="filter-frame" />
+                                <constraints>
+                                    <constraint firstAttribute="leading" id="filter-scroll-c0" firstItem="filter-body" secondItem="filter-content" secondAttribute="leading" constant="20" />
+                                    <constraint firstAttribute="trailing" id="filter-scroll-c1" firstItem="filter-content" secondItem="filter-body" secondAttribute="trailing" constant="20" />
+                                    <constraint firstAttribute="top" id="filter-scroll-c2" firstItem="filter-body" secondItem="filter-content" secondAttribute="top" constant="24" />
+                                    <constraint firstAttribute="bottom" id="filter-scroll-c3" firstItem="filter-content" secondItem="filter-body" secondAttribute="bottom" constant="16" />
+                                    <constraint firstAttribute="width" id="filter-scroll-c4" firstItem="filter-frame" secondItem="filter-body" secondAttribute="width" constant="40" />
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="filter-safe" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="leading" id="filter-view-c0" firstItem="filter-scroll" secondItem="filter-safe" secondAttribute="leading" />
+                            <constraint firstAttribute="trailing" id="filter-view-c1" firstItem="filter-safe" secondItem="filter-scroll" secondAttribute="trailing" />
+                            <constraint firstAttribute="top" id="filter-view-c2" firstItem="filter-scroll" secondItem="filter-safe" secondAttribute="top" />
+                            <constraint firstAttribute="bottom" id="filter-view-c3" firstItem="filter-scroll" secondItem="filter-safe" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="applyButton" destination="filter-apply" id="filter-vc-o0" />
+                        <outletCollection property="levelButtons" destination="filter-option0" id="filter-vc-oc0" />
+                        <outletCollection property="levelButtons" destination="filter-option1" id="filter-vc-oc1" />
+                        <outletCollection property="levelButtons" destination="filter-option2" id="filter-vc-oc2" />
+                        <outletCollection property="levelButtons" destination="filter-option3" id="filter-vc-oc3" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="filter-responder" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1700" y="0" />
+        </scene>
+    </scenes>
+</document>
