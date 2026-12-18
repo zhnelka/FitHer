@@ -82,7 +82,9 @@ final class FitHerFlowTests: XCTestCase {
         XCTAssertTrue(carousel.waitForExistence(timeout: 5))
         XCTAssertTrue(yoga.exists)
         let originalX = yoga.frame.minX
+        capture("schedule-before")
         carousel.swipeLeft()
+        capture("schedule-swiped")
         XCTAssertLessThan(yoga.frame.minX, originalX - 25)
         XCTAssertTrue(yoga.isHittable)
         yoga.tap()
