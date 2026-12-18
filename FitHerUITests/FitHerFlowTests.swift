@@ -75,6 +75,20 @@ final class FitHerFlowTests: XCTestCase {
         capture("loading")
     }
 
+    func testScheduleCardsSwipeToYoga() {
+        openMemberArea(mode: "sample")
+        let carousel = app.scrollViews["discover.scheduleCarousel"]
+        let yoga = app.buttons["discover.yoga"]
+        XCTAssertTrue(carousel.waitForExistence(timeout: 5))
+        XCTAssertTrue(yoga.exists)
+        let originalX = yoga.frame.minX
+        carousel.swipeLeft()
+        XCTAssertLessThan(yoga.frame.minX, originalX - 25)
+        XCTAssertTrue(yoga.isHittable)
+        yoga.tap()
+        XCTAssertTrue(app.buttons["bookingSelect"].waitForExistence(timeout: 5))
+    }
+
     // MARK: - Discover and community
 
     func testStudioAndCommunity() {

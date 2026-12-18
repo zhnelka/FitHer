@@ -593,7 +593,8 @@
                             </connections>
                             <accessibility key="accessibilityConfiguration" identifier="discover.schedule" />
                           </button>
-                          <scrollView id="q00205" translatesAutoresizingMaskIntoConstraints="NO" showsHorizontalScrollIndicator="NO" alwaysBounceHorizontal="NO" contentMode="scaleToFill">
+                          <scrollView id="q00205" translatesAutoresizingMaskIntoConstraints="NO" showsHorizontalScrollIndicator="YES" alwaysBounceHorizontal="YES" directionalLockEnabled="YES" contentMode="scaleToFill">
+                            <accessibility key="accessibilityConfiguration" identifier="discover.scheduleCarousel" />
                             <constraints>
                               <constraint id="q00206" firstAttribute="height" constant="211" />
                               <constraint id="q00208" firstItem="q00207" firstAttribute="top" secondItem="q00205" secondAttribute="top" />
