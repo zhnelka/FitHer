@@ -1,0 +1,364 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="feed-vc">
+    <device id="retina6_12" orientation="portrait" appearance="light" />
+    <dependencies>
+        <deployment identifier="iOS" />
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23504" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+    </dependencies>
+    <scenes>
+        <scene sceneID="feed-scene">
+            <objects>
+                <viewController id="feed-vc" storyboardIdentifier="Feed" customClass="FeedViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" id="feed-view">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <tableView id="feed-table" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" estimatedRowHeight="160">
+                                <rect key="frame" x="0" y="0" width="393" height="852" />
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <prototypes>
+                                    <tableViewCell id="post" customClass="FeedPostCell" customModule="FitHer" customModuleProvider="target" reuseIdentifier="Post" selectionStyle="none" rowHeight="352">
+                                        <rect key="frame" x="0" y="0" width="393" height="352" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" id="post-content" tableViewCell="post" contentMode="center">
+                                            <rect key="frame" x="0" y="0" width="393" height="352" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <stackView id="post-stack" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
+                                                    <rect key="frame" x="16" y="12" width="361" height="328" />
+                                                    <subviews>
+                                                        <stackView id="post-header" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="10" alignment="center">
+                                                            <rect key="frame" x="0" y="0" width="361" height="40" />
+                                                            <subviews>
+                                                                <imageView id="post-avatar" translatesAutoresizingMaskIntoConstraints="NO" userInteractionEnabled="NO" clipsSubviews="YES" contentMode="scaleAspectFill">
+                                                                    <rect key="frame" x="0" y="0" width="32" height="32" />
+                                                                    <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                    <color key="tintColor" white="0.68" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="32" id="post-avatar-height" />
+                                                                        <constraint firstAttribute="width" constant="32" id="post-avatar-width" />
+                                                                    </constraints>
+                                                                </imageView>
+                                                                <stackView id="post-namegroup" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="2">
+                                                                    <rect key="frame" x="50" y="0" width="311" height="40" />
+                                                                    <subviews>
+                                                                        <label id="post-name" translatesAutoresizingMaskIntoConstraints="NO" text="Helena in Group name" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
+                                                                            <rect key="frame" x="0" y="0" width="311" height="20" />
+                                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15" />
+                                                                            <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                        </label>
+                                                                        <label id="post-group" translatesAutoresizingMaskIntoConstraints="NO" text="3 min ago" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
+                                                                            <rect key="frame" x="0" y="22" width="311" height="16" />
+                                                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
+                                                                            <color key="textColor" white="0.4" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                        </label>
+                                                                    </subviews>
+                                                                </stackView>
+                                                            </subviews>
+                                                        </stackView>
+                                                        <stackView id="post-inline" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="0" alignment="top">
+                                                            <rect key="frame" x="0" y="50" width="361" height="300" />
+                                                            <subviews>
+                                                                <view id="post-inline-indent" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                    <rect key="frame" x="0" y="0" width="42" height="1" />
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="42" id="post-inline-indent-width" />
+                                                                        <constraint firstAttribute="height" constant="1" id="post-inline-indent-height" />
+                                                                    </constraints>
+                                                                </view>
+                                                                <stackView id="post-content-stack" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="5">
+                                                                    <rect key="frame" x="42" y="0" width="319" height="300" />
+                                                                    <subviews>
+                                                                        <imageView id="post-photo" translatesAutoresizingMaskIntoConstraints="NO" userInteractionEnabled="NO" clipsSubviews="YES" contentMode="scaleAspectFill">
+                                                                            <rect key="frame" x="0" y="0" width="319" height="319" />
+                                                                            <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                            <color key="tintColor" white="0.68" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                            <constraints>
+                                                                                <constraint firstItem="post-photo" firstAttribute="height" secondItem="post-photo" secondAttribute="width" id="post-photo-x0" multiplier="1:1" priority="999" />
+                                                                            </constraints>
+                                                                        </imageView>
+                                                                        <label id="post-text" translatesAutoresizingMaskIntoConstraints="NO" text="Good Training!!" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
+                                                                            <rect key="frame" x="0" y="250" width="361" height="24" />
+                                                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
+                                                                            <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                        </label>
+                                                                        <stackView id="post-interactions" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="16" alignment="center">
+                                                                            <rect key="frame" x="0" y="284" width="361" height="44" />
+                                                                            <subviews>
+                                                                                <button id="post-like" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                                                                    <rect key="frame" x="0" y="0" width="55" height="44" />
+                                                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                                                    <state key="normal" title="24">
+                                                                                        <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                                    </state>
+                                                                                    <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                                    <connections>
+                                                                                        <action selector="like:" destination="post" id="post-like-a0" eventType="touchUpInside" />
+                                                                                    </connections>
+                                                                                </button>
+                                                                                <button id="post-comment" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                                                                    <rect key="frame" x="0" y="0" width="55" height="44" />
+                                                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                                                                    <state key="normal" title="1">
+                                                                                        <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                                    </state>
+                                                                                    <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                                                    <connections>
+                                                                                        <action selector="openComments:" destination="post" id="post-comment-a0" eventType="touchUpInside" />
+                                                                                    </connections>
+                                                                                </button>
+                                                                                <view id="post-actions-spacer" translatesAutoresizingMaskIntoConstraints="NO">
+                                                                                    <rect key="frame" x="0" y="0" width="190" height="1" />
+                                                                                    <constraints>
+                                                                                        <constraint firstAttribute="height" constant="1" id="post-actions-spacer-height" />
+                                                                                    </constraints>
+                                                                                </view>
+                                                                            </subviews>
+                                                                            <constraints>
+                                                                                <constraint firstAttribute="height" id="post-interactions-c0" constant="44" />
+                                                                            </constraints>
+                                                                        </stackView>
+                                                                    </subviews>
+                                                                </stackView>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="top" id="post-content-c0" firstItem="post-stack" secondItem="post-content" secondAttribute="top" constant="12" />
+                                                <constraint firstAttribute="bottom" id="post-content-c1" firstItem="post-content" secondItem="post-stack" secondAttribute="bottom" constant="9" />
+                                                <constraint firstAttribute="leading" id="post-content-c2" firstItem="post-stack" secondItem="post-content" secondAttribute="leading" constant="16" />
+                                                <constraint firstAttribute="trailing" id="post-content-c3" firstItem="post-content" secondItem="post-stack" secondAttribute="trailing" constant="16" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="avatar" destination="post-avatar" id="post-o0" />
+                                            <outlet property="authorLabel" destination="post-name" id="post-o1" />
+                                            <outlet property="timeLabel" destination="post-group" id="post-o2" />
+                                            <outlet property="photo" destination="post-photo" id="post-o3" />
+                                            <outlet property="bodyLabel" destination="post-text" id="post-o4" />
+                                            <outlet property="likeButton" destination="post-like" id="post-o5" />
+                                            <outlet property="commentButton" destination="post-comment" id="post-o6" />
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="feed-safe" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="top" id="feed-view-c0" firstItem="feed-table" secondItem="feed-safe" secondAttribute="top" />
+                            <constraint firstAttribute="bottom" id="feed-view-c1" firstItem="feed-table" secondItem="feed-safe" secondAttribute="bottom" />
+                            <constraint firstAttribute="leading" id="feed-view-c2" firstItem="feed-table" secondItem="feed-view" secondAttribute="leading" />
+                            <constraint firstAttribute="trailing" id="feed-view-c3" firstItem="feed-view" secondItem="feed-table" secondAttribute="trailing" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="For you" id="feed-nav">
+                        <barButtonItem key="rightBarButtonItem" title="Chat" id="feed-chatButton">
+                            <connections>
+                                <action selector="openChat:" destination="feed-vc" id="feed-chatButton-a0" />
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="tableView" destination="feed-table" id="feed-vc-o0" />
+                        <outlet property="chatButton" destination="feed-chatButton" id="feed-vc-o1" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="feed-responder" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="0" y="0" />
+        </scene>
+        <scene sceneID="chat-scene">
+            <objects>
+                <viewController id="chat-vc" storyboardIdentifier="Chat" customClass="ChatViewController" customModule="FitHer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" id="chat-view">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <stackView id="thread-header" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="12" alignment="center">
+                                <rect key="frame" x="16" y="68" width="361" height="46" />
+                                <subviews>
+                                    <imageView id="thread-avatar" translatesAutoresizingMaskIntoConstraints="NO" userInteractionEnabled="NO" clipsSubviews="YES" contentMode="scaleAspectFill">
+                                        <rect key="frame" x="0" y="0" width="40" height="40" />
+                                        <color key="backgroundColor" white="0.95" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                        <color key="tintColor" white="0.68" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="40" id="thread-avatar-width" />
+                                            <constraint firstAttribute="height" constant="40" id="thread-avatar-height" />
+                                        </constraints>
+                                    </imageView>
+                                    <stackView id="thread-namegroup" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="2">
+                                        <rect key="frame" x="52" y="0" width="309" height="46" />
+                                        <subviews>
+                                            <label id="thread-name" translatesAutoresizingMaskIntoConstraints="NO" text="Helena Hills" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
+                                                <rect key="frame" x="0" y="0" width="300" height="22" />
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18" />
+                                                <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                            <label id="thread-local" translatesAutoresizingMaskIntoConstraints="NO" text="Saved on this device" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
+                                                <rect key="frame" x="0" y="24" width="300" height="18" />
+                                                <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
+                                                <color key="textColor" white="0.38" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <view id="thread-divider" translatesAutoresizingMaskIntoConstraints="NO">
+                                <rect key="frame" x="0" y="125" width="393" height="1" />
+                                <color key="backgroundColor" white="0.92" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="thread-divider-height" />
+                                </constraints>
+                            </view>
+                            <tableView id="thread-table" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" estimatedRowHeight="160">
+                                <rect key="frame" x="0" y="130" width="393" height="590" />
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <prototypes>
+                                    <tableViewCell id="bubble-in" customClass="ThreadBubbleCell" customModule="FitHer" customModuleProvider="target" reuseIdentifier="Incoming" selectionStyle="none" rowHeight="60">
+                                        <rect key="frame" x="0" y="0" width="393" height="60" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" id="bubble-in-content" tableViewCell="bubble-in" contentMode="center">
+                                            <rect key="frame" x="0" y="0" width="393" height="60" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <view id="bubble-in-bg" translatesAutoresizingMaskIntoConstraints="NO">
+                                                    <rect key="frame" x="16" y="4" width="240" height="44" />
+                                                    <color key="backgroundColor" white="0.94" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <subviews>
+                                                        <label id="bubble-in-label" translatesAutoresizingMaskIntoConstraints="NO" text="Message" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
+                                                            <rect key="frame" x="14" y="10" width="212" height="24" />
+                                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                                                            <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        </label>
+                                                    </subviews>
+                                                    <constraints>
+                                                        <constraint firstAttribute="top" id="bubble-in-bg-c0" firstItem="bubble-in-label" secondItem="bubble-in-bg" secondAttribute="top" constant="10" />
+                                                        <constraint firstAttribute="bottom" id="bubble-in-bg-c1" firstItem="bubble-in-bg" secondItem="bubble-in-label" secondAttribute="bottom" constant="10" />
+                                                        <constraint firstAttribute="leading" id="bubble-in-bg-c2" firstItem="bubble-in-label" secondItem="bubble-in-bg" secondAttribute="leading" constant="14" />
+                                                        <constraint firstAttribute="trailing" id="bubble-in-bg-c3" firstItem="bubble-in-bg" secondItem="bubble-in-label" secondAttribute="trailing" constant="14" />
+                                                    </constraints>
+                                                </view>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="bubble-in-bg" firstAttribute="top" secondItem="bubble-in-content" secondAttribute="top" id="bubble-in-content-x0" constant="5" />
+                                                <constraint firstItem="bubble-in-content" firstAttribute="bottom" secondItem="bubble-in-bg" secondAttribute="bottom" id="bubble-in-content-x1" constant="5" />
+                                                <constraint firstItem="bubble-in-bg" firstAttribute="width" secondItem="bubble-in-content" secondAttribute="width" id="bubble-in-content-x2" multiplier="0.80" relation="lessThanOrEqual" />
+                                                <constraint firstItem="bubble-in-bg" firstAttribute="leading" secondItem="bubble-in-content" secondAttribute="leading" id="bubble-in-content-x3" constant="16" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="label" destination="bubble-in-label" id="bubble-in-o0" />
+                                            <outlet property="bubble" destination="bubble-in-bg" id="bubble-in-o1" />
+                                        </connections>
+                                    </tableViewCell>
+                                    <tableViewCell id="bubble-out" customClass="ThreadBubbleCell" customModule="FitHer" customModuleProvider="target" reuseIdentifier="Outgoing" selectionStyle="none" rowHeight="60">
+                                        <rect key="frame" x="0" y="0" width="393" height="60" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" id="bubble-out-content" tableViewCell="bubble-out" contentMode="center">
+                                            <rect key="frame" x="0" y="0" width="393" height="60" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <view id="bubble-out-bg" translatesAutoresizingMaskIntoConstraints="NO">
+                                                    <rect key="frame" x="135" y="4" width="240" height="44" />
+                                                    <color key="backgroundColor" white="0.06" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <subviews>
+                                                        <label id="bubble-out-label" translatesAutoresizingMaskIntoConstraints="NO" text="Message" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
+                                                            <rect key="frame" x="14" y="10" width="212" height="24" />
+                                                            <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                        </label>
+                                                    </subviews>
+                                                    <constraints>
+                                                        <constraint firstAttribute="top" id="bubble-out-bg-c0" firstItem="bubble-out-label" secondItem="bubble-out-bg" secondAttribute="top" constant="10" />
+                                                        <constraint firstAttribute="bottom" id="bubble-out-bg-c1" firstItem="bubble-out-bg" secondItem="bubble-out-label" secondAttribute="bottom" constant="10" />
+                                                        <constraint firstAttribute="leading" id="bubble-out-bg-c2" firstItem="bubble-out-label" secondItem="bubble-out-bg" secondAttribute="leading" constant="14" />
+                                                        <constraint firstAttribute="trailing" id="bubble-out-bg-c3" firstItem="bubble-out-bg" secondItem="bubble-out-label" secondAttribute="trailing" constant="14" />
+                                                    </constraints>
+                                                </view>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="bubble-out-bg" firstAttribute="top" secondItem="bubble-out-content" secondAttribute="top" id="bubble-out-content-x0" constant="5" />
+                                                <constraint firstItem="bubble-out-content" firstAttribute="bottom" secondItem="bubble-out-bg" secondAttribute="bottom" id="bubble-out-content-x1" constant="5" />
+                                                <constraint firstItem="bubble-out-bg" firstAttribute="width" secondItem="bubble-out-content" secondAttribute="width" id="bubble-out-content-x2" multiplier="0.80" relation="lessThanOrEqual" />
+                                                <constraint firstItem="bubble-out-content" firstAttribute="trailing" secondItem="bubble-out-bg" secondAttribute="trailing" id="bubble-out-content-x3" constant="16" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="label" destination="bubble-out-label" id="bubble-out-o0" />
+                                            <outlet property="bubble" destination="bubble-out-bg" id="bubble-out-o1" />
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <stackView id="thread-composer" translatesAutoresizingMaskIntoConstraints="NO" axis="horizontal" spacing="6" alignment="center">
+                                <rect key="frame" x="12" y="732" width="369" height="50" />
+                                <subviews>
+                                    <textField id="thread-input" translatesAutoresizingMaskIntoConstraints="NO" borderStyle="roundedRect" placeholder="Message" minimumFontSize="15" contentVerticalAlignment="center">
+                                        <rect key="frame" x="0" y="0" width="319" height="44" />
+                                        <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences" returnKeyType="send" />
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="thread-input-height" />
+                                        </constraints>
+                                        <connections>
+                                            <action selector="updateSendState:" destination="chat-vc" id="thread-input-a0" eventType="editingChanged" />
+                                        </connections>
+                                    </textField>
+                                    <button id="thread-send" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system" contentMode="scaleToFill">
+                                        <rect key="frame" x="0" y="0" width="44" height="44" />
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
+                                        <state key="normal" title="">
+                                            <color key="titleColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                        </state>
+                                        <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                        <connections>
+                                            <action selector="send:" destination="chat-vc" id="thread-send-a0" eventType="touchUpInside" />
+                                        </connections>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="44" id="thread-send-width" />
+                                            <constraint firstAttribute="height" constant="44" id="thread-send-height" />
+                                        </constraints>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="chat-safe" />
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <color key="tintColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <constraints>
+                            <constraint firstAttribute="top" id="chat-view-c0" firstItem="thread-header" secondItem="chat-safe" secondAttribute="top" constant="8" />
+                            <constraint firstAttribute="leading" id="chat-view-c1" firstItem="thread-header" secondItem="chat-safe" secondAttribute="leading" constant="16" />
+                            <constraint firstAttribute="trailing" id="chat-view-c2" firstItem="chat-safe" secondItem="thread-header" secondAttribute="trailing" constant="16" />
+                            <constraint firstAttribute="top" id="chat-view-c3" firstItem="thread-divider" secondItem="thread-header" secondAttribute="bottom" constant="12" />
+                            <constraint firstAttribute="leading" id="chat-view-c4" firstItem="thread-divider" secondItem="chat-view" secondAttribute="leading" />
+                            <constraint firstAttribute="trailing" id="chat-view-c5" firstItem="chat-view" secondItem="thread-divider" secondAttribute="trailing" />
+                            <constraint firstAttribute="top" id="chat-view-c6" firstItem="thread-table" secondItem="thread-divider" secondAttribute="bottom" constant="4" />
+                            <constraint firstAttribute="leading" id="chat-view-c7" firstItem="thread-table" secondItem="chat-view" secondAttribute="leading" />
+                            <constraint firstAttribute="trailing" id="chat-view-c8" firstItem="chat-view" secondItem="thread-table" secondAttribute="trailing" />
+                            <constraint firstAttribute="top" id="chat-view-c9" firstItem="thread-composer" secondItem="thread-table" secondAttribute="bottom" constant="4" />
+                            <constraint firstAttribute="leading" id="chat-view-c10" firstItem="thread-composer" secondItem="chat-safe" secondAttribute="leading" constant="12" />
+                            <constraint firstAttribute="trailing" id="chat-view-c11" firstItem="chat-safe" secondItem="thread-composer" secondAttribute="trailing" constant="12" />
+                            <constraint firstAttribute="bottom" id="chat-view-c12" firstItem="thread-composer" secondItem="chat-safe" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Chat" id="chat-nav" />
+                    <connections>
+                        <outlet property="avatar" destination="thread-avatar" id="chat-vc-o0" />
+                        <outlet property="nameLabel" destination="thread-name" id="chat-vc-o1" />
+                        <outlet property="tableView" destination="thread-table" id="chat-vc-o2" />
+                        <outlet property="messageField" destination="thread-input" id="chat-vc-o3" />
+                        <outlet property="sendButton" destination="thread-send" id="chat-vc-o4" />
+                        <outlet property="composerBottom" destination="chat-view-c12" id="chat-vc-o5" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="chat-responder" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="820" y="0" />
+        </scene>
+    </scenes>
+</document>

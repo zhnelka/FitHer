@@ -26,7 +26,7 @@
                                     <activityIndicatorView id="lib-spin" translatesAutoresizingMaskIntoConstraints="NO" style="medium" hidesWhenStopped="YES" hidden="YES">
                                         <rect key="frame" x="0" y="62" width="361" height="20" />
                                     </activityIndicatorView>
-                                    <label id="lib-status" translatesAutoresizingMaskIntoConstraints="NO" text="Loading exercises…" numberOfLines="0" lineBreakMode="wordWrap">
+                                    <label id="lib-status" translatesAutoresizingMaskIntoConstraints="NO" text="Loading exercises…" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                         <rect key="frame" x="0" y="89" width="361" height="22" />
                                         <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
                                         <color key="textColor" white="0.28" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
@@ -86,12 +86,12 @@
                                                 <stackView id="lib-summary" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="4">
                                                     <rect key="frame" x="94" y="17" width="253" height="50" />
                                                     <subviews>
-                                                        <label id="lib-name" translatesAutoresizingMaskIntoConstraints="NO" text="Exercise name" numberOfLines="2" lineBreakMode="tailTruncation">
+                                                        <label id="lib-name" translatesAutoresizingMaskIntoConstraints="NO" text="Exercise name" numberOfLines="2" lineBreakMode="tailTruncation" opaque="NO">
                                                             <rect key="frame" x="0" y="0" width="253" height="20" />
                                                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
                                                             <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
                                                         </label>
-                                                        <label id="lib-meta" translatesAutoresizingMaskIntoConstraints="NO" text="Beginner · Shoulders" numberOfLines="1" lineBreakMode="wordWrap">
+                                                        <label id="lib-meta" translatesAutoresizingMaskIntoConstraints="NO" text="Beginner · Shoulders" numberOfLines="1" lineBreakMode="wordWrap" opaque="NO">
                                                             <rect key="frame" x="0" y="24" width="253" height="20" />
                                                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
                                                             <color key="textColor" white="0.35" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
@@ -176,32 +176,32 @@
                                                     <constraint firstAttribute="height" id="detail-photo-c0" constant="200" />
                                                 </constraints>
                                             </imageView>
-                                            <label id="detail-name" translatesAutoresizingMaskIntoConstraints="NO" text="Exercise name" numberOfLines="0" lineBreakMode="wordWrap">
+                                            <label id="detail-name" translatesAutoresizingMaskIntoConstraints="NO" text="Exercise name" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                                 <rect key="frame" x="0" y="212" width="353" height="35" />
                                                 <fontDescription key="fontDescription" type="system" weight="bold" pointSize="28" />
                                                 <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
                                             </label>
-                                            <label id="detail-meta" translatesAutoresizingMaskIntoConstraints="NO" text="Level · Category · Equipment" numberOfLines="0" lineBreakMode="wordWrap">
+                                            <label id="detail-meta" translatesAutoresizingMaskIntoConstraints="NO" text="Level · Category · Equipment" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                                 <rect key="frame" x="0" y="259" width="353" height="21" />
                                                 <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
                                                 <color key="textColor" white="0.35" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
                                             </label>
-                                            <label id="detail-muscles-title" translatesAutoresizingMaskIntoConstraints="NO" text="Muscles" numberOfLines="0" lineBreakMode="wordWrap">
+                                            <label id="detail-muscles-title" translatesAutoresizingMaskIntoConstraints="NO" text="Muscles" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                                 <rect key="frame" x="0" y="292" width="353" height="23" />
                                                 <fontDescription key="fontDescription" type="system" weight="bold" pointSize="18" />
                                                 <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
                                             </label>
-                                            <label id="detail-muscles" translatesAutoresizingMaskIntoConstraints="NO" text="Core" numberOfLines="0" lineBreakMode="wordWrap">
+                                            <label id="detail-muscles" translatesAutoresizingMaskIntoConstraints="NO" text="Core" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                                 <rect key="frame" x="0" y="327" width="353" height="22" />
                                                 <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
                                                 <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
                                             </label>
-                                            <label id="detail-steps-title" translatesAutoresizingMaskIntoConstraints="NO" text="How to do it" numberOfLines="0" lineBreakMode="wordWrap">
+                                            <label id="detail-steps-title" translatesAutoresizingMaskIntoConstraints="NO" text="How to do it" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                                 <rect key="frame" x="0" y="361" width="353" height="23" />
                                                 <fontDescription key="fontDescription" type="system" weight="bold" pointSize="18" />
                                                 <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
                                             </label>
-                                            <label id="detail-steps" translatesAutoresizingMaskIntoConstraints="NO" text="Instructions" numberOfLines="0" lineBreakMode="wordWrap">
+                                            <label id="detail-steps" translatesAutoresizingMaskIntoConstraints="NO" text="Instructions" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                                 <rect key="frame" x="0" y="396" width="353" height="175" />
                                                 <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
                                                 <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
@@ -274,7 +274,7 @@
                                     <stackView id="filter-body" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
                                         <rect key="frame" x="20" y="40" width="353" height="300" />
                                         <subviews>
-                                            <label id="filter-title" translatesAutoresizingMaskIntoConstraints="NO" text="Difficulty level" numberOfLines="0" lineBreakMode="wordWrap">
+                                            <label id="filter-title" translatesAutoresizingMaskIntoConstraints="NO" text="Difficulty level" numberOfLines="0" lineBreakMode="wordWrap" opaque="NO">
                                                 <rect key="frame" x="0" y="0" width="353" height="33" />
                                                 <fontDescription key="fontDescription" type="system" weight="bold" pointSize="24" />
                                                 <color key="textColor" white="0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />

@@ -22,7 +22,7 @@
                     <subviews>
                       <stackView id="q00016" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
                         <subviews>
-                          <label id="q00023" translatesAutoresizingMaskIntoConstraints="NO" text="FitHer" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00023" translatesAutoresizingMaskIntoConstraints="NO" text="FitHer" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="bold" pointSize="25" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
@@ -41,11 +41,11 @@
                               <constraint id="q00029" firstAttribute="height" constant="6" />
                             </constraints>
                           </view>
-                          <label id="q00030" translatesAutoresizingMaskIntoConstraints="NO" text="Create an account" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00030" translatesAutoresizingMaskIntoConstraints="NO" text="Create an account" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00031" translatesAutoresizingMaskIntoConstraints="NO" text="Enter your email to set up your local profile" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00031" translatesAutoresizingMaskIntoConstraints="NO" text="Enter your email to set up your local profile" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="15" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
@@ -62,7 +62,7 @@
                             <textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="emailAddress" returnKeyType="go" textContentType="email" />
                             <accessibility key="accessibilityConfiguration" identifier="welcome.email" />
                           </textField>
-                          <label id="q00037" translatesAutoresizingMaskIntoConstraints="NO" text="Enter a valid email address." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00037" translatesAutoresizingMaskIntoConstraints="NO" text="Enter a valid email address." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
                             <color key="textColor" red="0.6627450980392157" green="0.16862745098039217" blue="0.17647058823529413" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
@@ -93,7 +93,7 @@
                                 </constraints>
                                 <color key="backgroundColor" red="0.8862745098039215" green="0.8862745098039215" blue="0.8862745098039215" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                               </view>
-                              <label id="q00045" translatesAutoresizingMaskIntoConstraints="NO" text="or" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                              <label id="q00045" translatesAutoresizingMaskIntoConstraints="NO" text="or" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                 <fontDescription key="fontDescription" type="system" weight="regular" pointSize="13" />
                                 <color key="textColor" red="0.44313725490196076" green="0.44313725490196076" blue="0.44313725490196076" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                               </label>
@@ -364,7 +364,7 @@
                             </userDefinedRuntimeAttributes>
                             <subviews>
                               <imageView id="q00113" translatesAutoresizingMaskIntoConstraints="NO" image="nutrition" contentMode="scaleAspectFill" clipsSubviews="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249" />
-                              <label id="q00118" translatesAutoresizingMaskIntoConstraints="NO" text="Nutrition" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                              <label id="q00118" translatesAutoresizingMaskIntoConstraints="NO" text="Nutrition" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                 <fontDescription key="fontDescription" type="system" weight="bold" pointSize="22" />
                                 <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                               </label>
@@ -429,7 +429,7 @@
                                               </userDefinedRuntimeAttribute>
                                             </userDefinedRuntimeAttributes>
                                           </imageView>
-                                          <label id="q00147" translatesAutoresizingMaskIntoConstraints="NO" text="Marina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00147" translatesAutoresizingMaskIntoConstraints="NO" text="Marina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
@@ -472,7 +472,7 @@
                                               </userDefinedRuntimeAttribute>
                                             </userDefinedRuntimeAttributes>
                                           </imageView>
-                                          <label id="q00163" translatesAutoresizingMaskIntoConstraints="NO" text="Darina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00163" translatesAutoresizingMaskIntoConstraints="NO" text="Darina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
@@ -515,7 +515,7 @@
                                               </userDefinedRuntimeAttribute>
                                             </userDefinedRuntimeAttributes>
                                           </imageView>
-                                          <label id="q00179" translatesAutoresizingMaskIntoConstraints="NO" text="Aya" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00179" translatesAutoresizingMaskIntoConstraints="NO" text="Aya" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
@@ -558,7 +558,7 @@
                                               </userDefinedRuntimeAttribute>
                                             </userDefinedRuntimeAttributes>
                                           </imageView>
-                                          <label id="q00195" translatesAutoresizingMaskIntoConstraints="NO" text="Zarina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00195" translatesAutoresizingMaskIntoConstraints="NO" text="Zarina" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
@@ -629,15 +629,15 @@
                                               </userDefinedRuntimeAttribute>
                                             </userDefinedRuntimeAttributes>
                                           </imageView>
-                                          <label id="q00221" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00221" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
                                             <color key="textColor" red="0.4666666666666667" green="0.4666666666666667" blue="0.4666666666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
-                                          <label id="q00222" translatesAutoresizingMaskIntoConstraints="NO" text="Pilates" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00222" translatesAutoresizingMaskIntoConstraints="NO" text="Pilates" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
-                                          <label id="q00223" translatesAutoresizingMaskIntoConstraints="NO" text="13:00" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00223" translatesAutoresizingMaskIntoConstraints="NO" text="13:00" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
@@ -679,15 +679,15 @@
                                               </userDefinedRuntimeAttribute>
                                             </userDefinedRuntimeAttributes>
                                           </imageView>
-                                          <label id="q00238" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00238" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
                                             <color key="textColor" red="0.4666666666666667" green="0.4666666666666667" blue="0.4666666666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
-                                          <label id="q00239" translatesAutoresizingMaskIntoConstraints="NO" text="Stretching" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00239" translatesAutoresizingMaskIntoConstraints="NO" text="Stretching" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
-                                          <label id="q00240" translatesAutoresizingMaskIntoConstraints="NO" text="15:15" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00240" translatesAutoresizingMaskIntoConstraints="NO" text="15:15" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
@@ -729,15 +729,15 @@
                                               </userDefinedRuntimeAttribute>
                                             </userDefinedRuntimeAttributes>
                                           </imageView>
-                                          <label id="q00255" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00255" translatesAutoresizingMaskIntoConstraints="NO" text="training" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="12" />
                                             <color key="textColor" red="0.4666666666666667" green="0.4666666666666667" blue="0.4666666666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
-                                          <label id="q00256" translatesAutoresizingMaskIntoConstraints="NO" text="Yoga mat" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00256" translatesAutoresizingMaskIntoConstraints="NO" text="Yoga mat" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
-                                          <label id="q00257" translatesAutoresizingMaskIntoConstraints="NO" text="18:00" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                                          <label id="q00257" translatesAutoresizingMaskIntoConstraints="NO" text="18:00" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16" />
                                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                           </label>
@@ -811,11 +811,11 @@
                               <constraint id="q00286" firstAttribute="height" constant="126" />
                             </constraints>
                           </imageView>
-                          <label id="q00287" translatesAutoresizingMaskIntoConstraints="NO" text="Studio member" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00287" translatesAutoresizingMaskIntoConstraints="NO" text="Studio member" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13" />
                             <color key="textColor" red="0.4392156862745098" green="0.4392156862745098" blue="0.4392156862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00288" translatesAutoresizingMaskIntoConstraints="NO" text="Member" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00288" translatesAutoresizingMaskIntoConstraints="NO" text="Member" textAlignment="center" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="23" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
@@ -972,11 +972,11 @@
                               </userDefinedRuntimeAttribute>
                             </userDefinedRuntimeAttributes>
                           </imageView>
-                          <label id="q00331" translatesAutoresizingMaskIntoConstraints="NO" text="Marina" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00331" translatesAutoresizingMaskIntoConstraints="NO" text="Marina" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="bold" pointSize="28" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00333" translatesAutoresizingMaskIntoConstraints="NO" text="Studio Pilates" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00333" translatesAutoresizingMaskIntoConstraints="NO" text="Studio Pilates" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="17" />
                             <color key="textColor" red="0.3333333333333333" green="0.3333333333333333" blue="0.3333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
@@ -1062,31 +1062,31 @@
                               </userDefinedRuntimeAttribute>
                             </userDefinedRuntimeAttributes>
                           </imageView>
-                          <label id="q00361" translatesAutoresizingMaskIntoConstraints="NO" text="From the studio kitchen" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00361" translatesAutoresizingMaskIntoConstraints="NO" text="From the studio kitchen" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14" />
                             <color key="textColor" red="0.396078431372549" green="0.396078431372549" blue="0.396078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00362" translatesAutoresizingMaskIntoConstraints="NO" text="Pear &amp; yogurt bowl" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00362" translatesAutoresizingMaskIntoConstraints="NO" text="Pear &amp; yogurt bowl" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="bold" pointSize="27" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00363" translatesAutoresizingMaskIntoConstraints="NO" text="A quick snack inspired by our pear banner. Makes one bowl." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00363" translatesAutoresizingMaskIntoConstraints="NO" text="A quick snack inspired by our pear banner. Makes one bowl." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00364" translatesAutoresizingMaskIntoConstraints="NO" text="Ingredients" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00364" translatesAutoresizingMaskIntoConstraints="NO" text="Ingredients" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="19" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00365" translatesAutoresizingMaskIntoConstraints="NO" text="1 ripe pear&#10;½ cup plain yogurt or a plant-based alternative&#10;2 tablespoons rolled oats&#10;A pinch of cinnamon" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00365" translatesAutoresizingMaskIntoConstraints="NO" text="1 ripe pear&#10;½ cup plain yogurt or a plant-based alternative&#10;2 tablespoons rolled oats&#10;A pinch of cinnamon" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00366" translatesAutoresizingMaskIntoConstraints="NO" text="Preparation" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00366" translatesAutoresizingMaskIntoConstraints="NO" text="Preparation" textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="19" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
-                          <label id="q00367" translatesAutoresizingMaskIntoConstraints="NO" text="Dice the pear. Spoon the yogurt into a bowl, add the fruit and oats, and finish with cinnamon." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251">
+                          <label id="q00367" translatesAutoresizingMaskIntoConstraints="NO" text="Dice the pear. Spoon the yogurt into a bowl, add the fruit and oats, and finish with cinnamon." textAlignment="natural" numberOfLines="0" verticalHuggingPriority="251" opaque="NO">
                             <fontDescription key="fontDescription" type="system" weight="regular" pointSize="16" />
                             <color key="textColor" red="0.09019607843137255" green="0.09019607843137255" blue="0.09019607843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                           </label>
